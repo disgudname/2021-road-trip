@@ -1,0 +1,1136 @@
+[
+  {
+    "filename": "IMG_0579.JPG",
+    "timestamp": "2021-06-21T23:23:19-04:00",
+    "lat": 38.022894,
+    "lon": -78.463119,
+    "location": "",
+    "description": "",
+    "is_video": false
+  },
+  {
+    "filename": "IMG_0581.MOV",
+    "timestamp": "2021-06-22T03:51:55+00:00",
+    "lat": null,
+    "lon": null,
+    "location": "",
+    "description": "",
+    "is_video": true
+  },
+  {
+    "filename": "IMG_0582.MOV",
+    "timestamp": "2021-06-22T06:14:24+00:00",
+    "lat": null,
+    "lon": null,
+    "location": "",
+    "description": "",
+    "is_video": true
+  },
+  {
+    "filename": "IMG_0583.MOV",
+    "timestamp": "2021-06-22T19:57:20+00:00",
+    "lat": null,
+    "lon": null,
+    "location": "",
+    "description": "",
+    "is_video": true
+  },
+  {
+    "filename": "IMG_0587.JPG",
+    "timestamp": "2021-06-22T20:38:49-05:00",
+    "lat": 35.380253,
+    "lon": -97.062661,
+    "location": "",
+    "description": "",
+    "is_video": false
+  },
+  {
+    "filename": "IMG_0588.JPG",
+    "timestamp": "2021-06-22T20:38:53-05:00",
+    "lat": 35.380931,
+    "lon": -97.064317,
+    "location": "",
+    "description": "",
+    "is_video": false
+  },
+  {
+    "filename": "IMG_0584.MOV",
+    "timestamp": "2021-06-23T00:51:22+00:00",
+    "lat": null,
+    "lon": null,
+    "location": "",
+    "description": "",
+    "is_video": true
+  },
+  {
+    "filename": "IMG_0585.MOV",
+    "timestamp": "2021-06-23T01:33:19+00:00",
+    "lat": null,
+    "lon": null,
+    "location": "",
+    "description": "",
+    "is_video": true
+  },
+  {
+    "filename": "IMG_0586.MOV",
+    "timestamp": "2021-06-23T01:33:52+00:00",
+    "lat": null,
+    "lon": null,
+    "location": "",
+    "description": "",
+    "is_video": true
+  },
+  {
+    "filename": "IMG_0590.JPG",
+    "timestamp": "2021-06-23T06:29:51-05:00",
+    "lat": 35.196011,
+    "lon": -100.803169,
+    "location": "",
+    "description": "",
+    "is_video": false
+  },
+  {
+    "filename": "IMG_0592.JPG",
+    "timestamp": "2021-06-23T06:44:15-05:00",
+    "lat": 35.197169,
+    "lon": -100.802597,
+    "location": "",
+    "description": "",
+    "is_video": false
+  },
+  {
+    "filename": "IMG_0593.JPG",
+    "timestamp": "2021-06-23T06:44:17-05:00",
+    "lat": 35.197164,
+    "lon": -100.802581,
+    "location": "",
+    "description": "",
+    "is_video": false
+  },
+  {
+    "filename": "IMG_0594.JPG",
+    "timestamp": "2021-06-23T08:58:43-05:00",
+    "lat": 35.249772,
+    "lon": -102.78765,
+    "location": "",
+    "description": "",
+    "is_video": false
+  },
+  {
+    "filename": "IMG_0595.JPG",
+    "timestamp": "2021-06-23T11:21:31-06:00",
+    "lat": 34.974594,
+    "lon": -104.952919,
+    "location": "",
+    "description": "",
+    "is_video": false
+  },
+  {
+    "filename": "IMG_0596.JPG",
+    "timestamp": "2021-06-23T11:21:31-06:00",
+    "lat": 34.974594,
+    "lon": -104.952919,
+    "location": "",
+    "description": "",
+    "is_video": false
+  },
+  {
+    "filename": "IMG_2862.JPG",
+    "timestamp": "2021-06-23T11:21:31-06:00",
+    "lat": 34.974594,
+    "lon": -104.952919,
+    "location": "",
+    "description": "",
+    "is_video": false
+  },
+  {
+    "filename": "64616477078__CF85B1C3-6D62-4A81-971C-1EC45FBCFC5D.fullsizerender.JPG",
+    "timestamp": "2021-06-23T12:12:50-06:00",
+    "lat": null,
+    "lon": null,
+    "location": "",
+    "description": "",
+    "is_video": false
+  },
+  {
+    "filename": "IMG_0598.JPG",
+    "timestamp": "2021-06-23T13:08:27-06:00",
+    "lat": 35.105992,
+    "lon": -106.646111,
+    "location": "",
+    "description": "",
+    "is_video": false
+  },
+  {
+    "filename": "IMG_0599.JPG",
+    "timestamp": "2021-06-23T15:07:55-07:00",
+    "lat": 35.373867,
+    "lon": -109.035072,
+    "location": "",
+    "description": "",
+    "is_video": false
+  },
+  {
+    "filename": "IMG_0600.JPG",
+    "timestamp": "2021-06-23T16:08:12-06:00",
+    "lat": 35.3713,
+    "lon": -109.040558,
+    "location": "",
+    "description": "",
+    "is_video": false
+  },
+  {
+    "filename": "IMG_0601.JPG",
+    "timestamp": "2021-06-23T16:08:15-06:00",
+    "lat": 35.370531,
+    "lon": -109.041861,
+    "location": "",
+    "description": "",
+    "is_video": false
+  },
+  {
+    "filename": "IMG_0604.JPG",
+    "timestamp": "2021-06-23T18:31:03-07:00",
+    "lat": 35.247764,
+    "lon": -111.848419,
+    "location": "",
+    "description": "",
+    "is_video": false
+  },
+  {
+    "filename": "IMG_0605.JPG",
+    "timestamp": "2021-06-23T18:31:36-07:00",
+    "lat": 35.249611,
+    "lon": -111.861297,
+    "location": "",
+    "description": "",
+    "is_video": false
+  },
+  {
+    "filename": "IMG_0606.JPG",
+    "timestamp": "2021-06-23T19:55:08-07:00",
+    "lat": 35.190839,
+    "lon": -113.328361,
+    "location": "",
+    "description": "",
+    "is_video": false
+  },
+  {
+    "filename": "IMG_0607.JPG",
+    "timestamp": "2021-06-23T19:55:20-07:00",
+    "lat": 35.191239,
+    "lon": -113.332847,
+    "location": "",
+    "description": "",
+    "is_video": false
+  },
+  {
+    "filename": "IMG_0608.JPG",
+    "timestamp": "2021-06-23T19:55:21-07:00",
+    "lat": 35.19125,
+    "lon": -113.333222,
+    "location": "",
+    "description": "",
+    "is_video": false
+  },
+  {
+    "filename": "IMG_0609.JPG",
+    "timestamp": "2021-06-23T19:55:22-07:00",
+    "lat": 35.191261,
+    "lon": -113.333969,
+    "location": "",
+    "description": "",
+    "is_video": false
+  },
+  {
+    "filename": "IMG_0610.JPG",
+    "timestamp": "2021-06-23T19:55:23-07:00",
+    "lat": 35.191264,
+    "lon": -113.334342,
+    "location": "",
+    "description": "",
+    "is_video": false
+  },
+  {
+    "filename": "IMG_0611.JPG",
+    "timestamp": "2021-06-23T19:55:51-07:00",
+    "lat": 35.191189,
+    "lon": -113.344703,
+    "location": "",
+    "description": "",
+    "is_video": false
+  },
+  {
+    "filename": "IMG_0602(1).MOV",
+    "timestamp": "2021-06-23T23:54:29+00:00",
+    "lat": null,
+    "lon": null,
+    "location": "",
+    "description": "",
+    "is_video": true
+  },
+  {
+    "filename": "IMG_0602.mov",
+    "timestamp": "2021-06-23T23:56:02+00:00",
+    "lat": null,
+    "lon": null,
+    "location": "",
+    "description": "",
+    "is_video": true
+  },
+  {
+    "filename": "IMG_0613.JPG",
+    "timestamp": "2021-06-24T08:25:10-07:00",
+    "lat": 35.841369,
+    "lon": -114.571403,
+    "location": "",
+    "description": "",
+    "is_video": false
+  },
+  {
+    "filename": "IMG_0614.JPG",
+    "timestamp": "2021-06-24T08:26:17-07:00",
+    "lat": 35.850964,
+    "lon": -114.590806,
+    "location": "",
+    "description": "",
+    "is_video": false
+  },
+  {
+    "filename": "IMG_2863.JPG",
+    "timestamp": "2021-06-24T08:26:17-07:00",
+    "lat": 35.850964,
+    "lon": -114.590806,
+    "location": "",
+    "description": "",
+    "is_video": false
+  },
+  {
+    "filename": "IMG_0615.JPG",
+    "timestamp": "2021-06-24T08:30:41-07:00",
+    "lat": 35.882119,
+    "lon": -114.615356,
+    "location": "",
+    "description": "",
+    "is_video": false
+  },
+  {
+    "filename": "IMG_0616.JPG",
+    "timestamp": "2021-06-24T08:32:33-07:00",
+    "lat": 35.882119,
+    "lon": -114.615325,
+    "location": "",
+    "description": "",
+    "is_video": false
+  },
+  {
+    "filename": "IMG_0617.JPG",
+    "timestamp": "2021-06-24T08:33:28-07:00",
+    "lat": 35.882125,
+    "lon": -114.615372,
+    "location": "",
+    "description": "",
+    "is_video": false
+  },
+  {
+    "filename": "IMG_0618.JPG",
+    "timestamp": "2021-06-24T08:39:04-07:00",
+    "lat": 35.881972,
+    "lon": -114.615228,
+    "location": "",
+    "description": "",
+    "is_video": false
+  },
+  {
+    "filename": "IMG_0619.JPG",
+    "timestamp": "2021-06-24T08:39:07-07:00",
+    "lat": 35.881969,
+    "lon": -114.615228,
+    "location": "",
+    "description": "",
+    "is_video": false
+  },
+  {
+    "filename": "IMG_0620.JPG",
+    "timestamp": "2021-06-24T09:43:47-07:00",
+    "lat": 36.133158,
+    "lon": -115.179992,
+    "location": "",
+    "description": "",
+    "is_video": false
+  },
+  {
+    "filename": "IMG_0621.JPG",
+    "timestamp": "2021-06-24T09:43:47-07:00",
+    "lat": 36.132961,
+    "lon": -115.180078,
+    "location": "",
+    "description": "",
+    "is_video": false
+  },
+  {
+    "filename": "IMG_0622.JPG",
+    "timestamp": "2021-06-24T12:15:05-07:00",
+    "lat": 37.532364,
+    "lon": -115.232156,
+    "location": "",
+    "description": "",
+    "is_video": false
+  },
+  {
+    "filename": "IMG_0623(1).JPG",
+    "timestamp": "2021-06-24T13:19:58-07:00",
+    "lat": 38.097461,
+    "lon": -116.078622,
+    "location": "",
+    "description": "",
+    "is_video": false
+  },
+  {
+    "filename": "IMG_0623.JPG",
+    "timestamp": "2021-06-24T13:19:58-07:00",
+    "lat": 38.097461,
+    "lon": -116.078622,
+    "location": "",
+    "description": "",
+    "is_video": false
+  },
+  {
+    "filename": "IMG_0624.JPG",
+    "timestamp": "2021-06-24T13:20:18-07:00",
+    "lat": 38.097378,
+    "lon": -116.078667,
+    "location": "",
+    "description": "",
+    "is_video": false
+  },
+  {
+    "filename": "IMG_0625.JPG",
+    "timestamp": "2021-06-24T13:20:35-07:00",
+    "lat": 38.097364,
+    "lon": -116.07875,
+    "location": "",
+    "description": "",
+    "is_video": false
+  },
+  {
+    "filename": "IMG_0626.JPG",
+    "timestamp": "2021-06-24T13:20:40-07:00",
+    "lat": 38.097367,
+    "lon": -116.07875,
+    "location": "",
+    "description": "",
+    "is_video": false
+  },
+  {
+    "filename": "IMG_0627.JPG",
+    "timestamp": "2021-06-24T13:21:11-07:00",
+    "lat": 38.097181,
+    "lon": -116.078667,
+    "location": "",
+    "description": "",
+    "is_video": false
+  },
+  {
+    "filename": "IMG_2883.JPG",
+    "timestamp": "2021-06-24T13:21:11-07:00",
+    "lat": 38.097181,
+    "lon": -116.078667,
+    "location": "",
+    "description": "",
+    "is_video": false
+  },
+  {
+    "filename": "IMG_0628.JPG",
+    "timestamp": "2021-06-24T13:21:13-07:00",
+    "lat": 38.097181,
+    "lon": -116.078667,
+    "location": "",
+    "description": "",
+    "is_video": false
+  },
+  {
+    "filename": "IMG_0629.JPG",
+    "timestamp": "2021-06-24T14:40:11-07:00",
+    "lat": 37.643531,
+    "lon": -115.739303,
+    "location": "",
+    "description": "",
+    "is_video": false
+  },
+  {
+    "filename": "IMG_0630.JPG",
+    "timestamp": "2021-06-24T15:13:32-07:00",
+    "lat": 37.532283,
+    "lon": -115.242967,
+    "location": "",
+    "description": "",
+    "is_video": false
+  },
+  {
+    "filename": "IMG_0631.JPG",
+    "timestamp": "2021-06-24T17:51:27-07:00",
+    "lat": 35.946583,
+    "lon": -115.183358,
+    "location": "",
+    "description": "",
+    "is_video": false
+  },
+  {
+    "filename": "IMG_0632.JPG",
+    "timestamp": "2021-06-24T18:02:46-07:00",
+    "lat": 35.780061,
+    "lon": -115.328972,
+    "location": "",
+    "description": "",
+    "is_video": false
+  },
+  {
+    "filename": "IMG_0633.JPG",
+    "timestamp": "2021-06-24T18:02:47-07:00",
+    "lat": 35.779542,
+    "lon": -115.329353,
+    "location": "",
+    "description": "",
+    "is_video": false
+  },
+  {
+    "filename": "IMG_0634.JPG",
+    "timestamp": "2021-06-24T20:34:07-07:00",
+    "lat": 35.008358,
+    "lon": -117.719794,
+    "location": "",
+    "description": "",
+    "is_video": false
+  },
+  {
+    "filename": "IMG_0639.JPG",
+    "timestamp": "2021-06-25T05:31:49-07:00",
+    "lat": 35.008308,
+    "lon": -117.71975,
+    "location": "",
+    "description": "",
+    "is_video": false
+  },
+  {
+    "filename": "IMG_0640.JPG",
+    "timestamp": "2021-06-25T05:32:08-07:00",
+    "lat": 35.0083,
+    "lon": -117.71975,
+    "location": "",
+    "description": "",
+    "is_video": false
+  },
+  {
+    "filename": "IMG_0641.JPG",
+    "timestamp": "2021-06-25T06:48:36-07:00",
+    "lat": 35.606147,
+    "lon": -117.668281,
+    "location": "",
+    "description": "",
+    "is_video": false
+  },
+  {
+    "filename": "IMG_0642.JPG",
+    "timestamp": "2021-06-25T06:48:37-07:00",
+    "lat": 35.606147,
+    "lon": -117.668281,
+    "location": "",
+    "description": "",
+    "is_video": false
+  },
+  {
+    "filename": "IMG_0645.JPG",
+    "timestamp": "2021-06-25T12:33:13-07:00",
+    "lat": 37.730869,
+    "lon": -118.969597,
+    "location": "",
+    "description": "",
+    "is_video": false
+  },
+  {
+    "filename": "IMG_0646.JPG",
+    "timestamp": "2021-06-25T15:26:33-07:00",
+    "lat": 38.328117,
+    "lon": -119.63395,
+    "location": "",
+    "description": "",
+    "is_video": false
+  },
+  {
+    "filename": "IMG_0647.JPG",
+    "timestamp": "2021-06-25T15:32:15-07:00",
+    "lat": 38.318036,
+    "lon": -119.664925,
+    "location": "",
+    "description": "",
+    "is_video": false
+  },
+  {
+    "filename": "IMG_0648.JPG",
+    "timestamp": "2021-06-25T15:35:45-07:00",
+    "lat": 38.323281,
+    "lon": -119.679261,
+    "location": "",
+    "description": "",
+    "is_video": false
+  },
+  {
+    "filename": "IMG_0649.JPG",
+    "timestamp": "2021-06-25T16:00:29-07:00",
+    "lat": 38.340717,
+    "lon": -119.825608,
+    "location": "",
+    "description": "",
+    "is_video": false
+  },
+  {
+    "filename": "IMG_0650.JPG",
+    "timestamp": "2021-06-25T16:00:37-07:00",
+    "lat": 38.340717,
+    "lon": -119.825608,
+    "location": "",
+    "description": "",
+    "is_video": false
+  },
+  {
+    "filename": "IMG_0651.JPG",
+    "timestamp": "2021-06-25T16:00:39-07:00",
+    "lat": 38.340714,
+    "lon": -119.825608,
+    "location": "",
+    "description": "",
+    "is_video": false
+  },
+  {
+    "filename": "IMG_0652.JPG",
+    "timestamp": "2021-06-25T16:00:54-07:00",
+    "lat": 38.340708,
+    "lon": -119.825592,
+    "location": "",
+    "description": "",
+    "is_video": false
+  },
+  {
+    "filename": "IMG_0653.JPG",
+    "timestamp": "2021-06-25T16:04:10-07:00",
+    "lat": 38.352425,
+    "lon": -119.854339,
+    "location": "",
+    "description": "",
+    "is_video": false
+  },
+  {
+    "filename": "IMG_0643.MOV",
+    "timestamp": "2021-06-25T17:41:42+00:00",
+    "lat": null,
+    "lon": null,
+    "location": "",
+    "description": "",
+    "is_video": true
+  },
+  {
+    "filename": "IMG_0644.MOV",
+    "timestamp": "2021-06-25T17:42:00+00:00",
+    "lat": null,
+    "lon": null,
+    "location": "",
+    "description": "",
+    "is_video": true
+  },
+  {
+    "filename": "IMG_0655.JPG",
+    "timestamp": "2021-06-25T18:49:20-07:00",
+    "lat": 37.689475,
+    "lon": -121.812203,
+    "location": "",
+    "description": "",
+    "is_video": false
+  },
+  {
+    "filename": "IMG_0656.JPG",
+    "timestamp": "2021-06-25T18:50:11-07:00",
+    "lat": 37.687042,
+    "lon": -121.812378,
+    "location": "",
+    "description": "",
+    "is_video": false
+  },
+  {
+    "filename": "IMG_0657.JPG",
+    "timestamp": "2021-06-25T18:50:23-07:00",
+    "lat": 37.685928,
+    "lon": -121.812386,
+    "location": "",
+    "description": "",
+    "is_video": false
+  },
+  {
+    "filename": "IMG_0658.JPG",
+    "timestamp": "2021-06-25T18:50:29-07:00",
+    "lat": 37.685283,
+    "lon": -121.812378,
+    "location": "",
+    "description": "",
+    "is_video": false
+  },
+  {
+    "filename": "IMG_0659.JPG",
+    "timestamp": "2021-06-25T18:50:39-07:00",
+    "lat": 37.684319,
+    "lon": -121.812386,
+    "location": "",
+    "description": "",
+    "is_video": false
+  },
+  {
+    "filename": "IMG_0660.JPG",
+    "timestamp": "2021-06-25T18:51:15-07:00",
+    "lat": 37.682808,
+    "lon": -121.81105,
+    "location": "",
+    "description": "",
+    "is_video": false
+  },
+  {
+    "filename": "IMG_0661.JPG",
+    "timestamp": "2021-06-25T19:20:19-07:00",
+    "lat": 37.686717,
+    "lon": -121.628625,
+    "location": "",
+    "description": "",
+    "is_video": false
+  },
+  {
+    "filename": "IMG_2908.JPG",
+    "timestamp": "2021-06-25T19:20:19-07:00",
+    "lat": 37.686717,
+    "lon": -121.628625,
+    "location": "",
+    "description": "",
+    "is_video": false
+  },
+  {
+    "filename": "IMG_0662.JPG",
+    "timestamp": "2021-06-25T19:20:21-07:00",
+    "lat": 37.6867,
+    "lon": -121.628303,
+    "location": "",
+    "description": "",
+    "is_video": false
+  },
+  {
+    "filename": "IMG_0665.JPG",
+    "timestamp": "2021-06-26T08:37:19-07:00",
+    "lat": 35.43195,
+    "lon": -120.887458,
+    "location": "",
+    "description": "",
+    "is_video": false
+  },
+  {
+    "filename": "IMG_2909.JPG",
+    "timestamp": "2021-06-26T08:37:19-07:00",
+    "lat": 35.43195,
+    "lon": -120.887458,
+    "location": "",
+    "description": "",
+    "is_video": false
+  },
+  {
+    "filename": "IMG_0667.JPG",
+    "timestamp": "2021-06-26T08:39:21-07:00",
+    "lat": 35.431881,
+    "lon": -120.887589,
+    "location": "",
+    "description": "",
+    "is_video": false
+  },
+  {
+    "filename": "IMG_0668.JPG",
+    "timestamp": "2021-06-26T09:56:45-07:00",
+    "lat": 34.805436,
+    "lon": -120.445306,
+    "location": "",
+    "description": "",
+    "is_video": false
+  },
+  {
+    "filename": "IMG_0669.JPG",
+    "timestamp": "2021-06-26T11:30:38-07:00",
+    "lat": 34.296744,
+    "lon": -119.341125,
+    "location": "",
+    "description": "",
+    "is_video": false
+  },
+  {
+    "filename": "IMG_0670.JPG",
+    "timestamp": "2021-06-26T11:30:40-07:00",
+    "lat": 34.296497,
+    "lon": -119.340936,
+    "location": "",
+    "description": "",
+    "is_video": false
+  },
+  {
+    "filename": "IMG_0671.JPG",
+    "timestamp": "2021-06-26T12:47:18-07:00",
+    "lat": 34.039078,
+    "lon": -118.551947,
+    "location": "",
+    "description": "",
+    "is_video": false
+  },
+  {
+    "filename": "IMG_0664.MOV",
+    "timestamp": "2021-06-26T14:02:41+00:00",
+    "lat": null,
+    "lon": null,
+    "location": "",
+    "description": "",
+    "is_video": true
+  },
+  {
+    "filename": "IMG_0666.MOV",
+    "timestamp": "2021-06-26T15:37:39+00:00",
+    "lat": null,
+    "lon": null,
+    "location": "",
+    "description": "",
+    "is_video": true
+  },
+  {
+    "filename": "IMG_0675.JPG",
+    "timestamp": "2021-06-26T18:45:31-07:00",
+    "lat": 34.851047,
+    "lon": -114.623986,
+    "location": "",
+    "description": "",
+    "is_video": false
+  },
+  {
+    "filename": "IMG_0672.MOV",
+    "timestamp": "2021-06-26T20:15:53+00:00",
+    "lat": null,
+    "lon": null,
+    "location": "",
+    "description": "",
+    "is_video": true
+  },
+  {
+    "filename": "IMG_0673.MOV",
+    "timestamp": "2021-06-26T23:49:54+00:00",
+    "lat": null,
+    "lon": null,
+    "location": "",
+    "description": "",
+    "is_video": true
+  },
+  {
+    "filename": "IMG_0674.MOV",
+    "timestamp": "2021-06-27T01:14:00+00:00",
+    "lat": null,
+    "lon": null,
+    "location": "",
+    "description": "",
+    "is_video": true
+  },
+  {
+    "filename": "IMG_0676.MOV",
+    "timestamp": "2021-06-27T01:59:41+00:00",
+    "lat": null,
+    "lon": null,
+    "location": "",
+    "description": "",
+    "is_video": true
+  },
+  {
+    "filename": "IMG_0677.MOV",
+    "timestamp": "2021-06-27T02:30:49+00:00",
+    "lat": null,
+    "lon": null,
+    "location": "",
+    "description": "",
+    "is_video": true
+  },
+  {
+    "filename": "IMG_0679.MOV",
+    "timestamp": "2021-06-27T19:26:09+00:00",
+    "lat": null,
+    "lon": null,
+    "location": "",
+    "description": "",
+    "is_video": true
+  },
+  {
+    "filename": "IMG_0682.JPG",
+    "timestamp": "2021-06-27T19:57:22-05:00",
+    "lat": 35.196328,
+    "lon": -100.803331,
+    "location": "",
+    "description": "",
+    "is_video": false
+  },
+  {
+    "filename": "IMG_0684.JPG",
+    "timestamp": "2021-06-27T21:26:58-05:00",
+    "lat": 35.196331,
+    "lon": -100.803314,
+    "location": "",
+    "description": "",
+    "is_video": false
+  },
+  {
+    "filename": "IMG_0685.JPG",
+    "timestamp": "2021-06-27T21:36:42-05:00",
+    "lat": 35.196342,
+    "lon": -100.803314,
+    "location": "",
+    "description": "",
+    "is_video": false
+  },
+  {
+    "filename": "IMG_0686.PNG",
+    "timestamp": "2021-06-27T21:38:02",
+    "lat": null,
+    "lon": null,
+    "location": "",
+    "description": "",
+    "is_video": false
+  },
+  {
+    "filename": "IMG_0687.JPG",
+    "timestamp": "2021-06-27T21:46:24-05:00",
+    "lat": 35.196536,
+    "lon": -100.803453,
+    "location": "",
+    "description": "",
+    "is_video": false
+  },
+  {
+    "filename": "IMG_0688.JPG",
+    "timestamp": "2021-06-27T21:46:33-05:00",
+    "lat": 35.196533,
+    "lon": -100.803453,
+    "location": "",
+    "description": "",
+    "is_video": false
+  },
+  {
+    "filename": "IMG_0689.JPG",
+    "timestamp": "2021-06-27T21:50:25-05:00",
+    "lat": 35.196525,
+    "lon": -100.803453,
+    "location": "",
+    "description": "",
+    "is_video": false
+  },
+  {
+    "filename": "IMG_0690.JPG",
+    "timestamp": "2021-06-27T21:50:43-05:00",
+    "lat": 35.196525,
+    "lon": -100.803453,
+    "location": "",
+    "description": "",
+    "is_video": false
+  },
+  {
+    "filename": "IMG_0691.JPG",
+    "timestamp": "2021-06-27T21:51:13-05:00",
+    "lat": 35.196531,
+    "lon": -100.803453,
+    "location": "",
+    "description": "",
+    "is_video": false
+  },
+  {
+    "filename": "IMG_0692.JPG",
+    "timestamp": "2021-06-27T22:08:54-05:00",
+    "lat": 35.196342,
+    "lon": -100.803314,
+    "location": "",
+    "description": "",
+    "is_video": false
+  },
+  {
+    "filename": "IMG_0693.JPG",
+    "timestamp": "2021-06-27T22:09:07-05:00",
+    "lat": 35.196339,
+    "lon": -100.803314,
+    "location": "",
+    "description": "",
+    "is_video": false
+  },
+  {
+    "filename": "IMG_0694.JPG",
+    "timestamp": "2021-06-27T22:09:19-05:00",
+    "lat": 35.196353,
+    "lon": -100.803314,
+    "location": "",
+    "description": "",
+    "is_video": false
+  },
+  {
+    "filename": "IMG_0695.JPG",
+    "timestamp": "2021-06-27T22:09:32-05:00",
+    "lat": 35.196358,
+    "lon": -100.803314,
+    "location": "",
+    "description": "",
+    "is_video": false
+  },
+  {
+    "filename": "IMG_0696.JPG",
+    "timestamp": "2021-06-27T22:25:36-05:00",
+    "lat": 35.196456,
+    "lon": -100.803178,
+    "location": "",
+    "description": "",
+    "is_video": false
+  },
+  {
+    "filename": "IMG_0697.JPG",
+    "timestamp": "2021-06-27T22:30:55-05:00",
+    "lat": 35.196367,
+    "lon": -100.803322,
+    "location": "",
+    "description": "",
+    "is_video": false
+  },
+  {
+    "filename": "IMG_0703.JPG",
+    "timestamp": "2021-06-28T20:03:42-05:00",
+    "lat": 35.596967,
+    "lon": -89.054572,
+    "location": "",
+    "description": "",
+    "is_video": false
+  },
+  {
+    "filename": "IMG_0704.JPG",
+    "timestamp": "2021-06-28T20:12:27-05:00",
+    "lat": 35.653611,
+    "lon": -88.882539,
+    "location": "",
+    "description": "",
+    "is_video": false
+  },
+  {
+    "filename": "IMG_0698.MOV",
+    "timestamp": "2021-06-28T22:55:32+00:00",
+    "lat": null,
+    "lon": null,
+    "location": "",
+    "description": "",
+    "is_video": true
+  },
+  {
+    "filename": "IMG_0699.MOV",
+    "timestamp": "2021-06-28T23:53:16+00:00",
+    "lat": null,
+    "lon": null,
+    "location": "",
+    "description": "",
+    "is_video": true
+  },
+  {
+    "filename": "IMG_0700.MOV",
+    "timestamp": "2021-06-28T23:54:29+00:00",
+    "lat": null,
+    "lon": null,
+    "location": "",
+    "description": "",
+    "is_video": true
+  },
+  {
+    "filename": "IMG_0701.MOV",
+    "timestamp": "2021-06-29T00:55:43+00:00",
+    "lat": null,
+    "lon": null,
+    "location": "",
+    "description": "",
+    "is_video": true
+  },
+  {
+    "filename": "IMG_0702.MOV",
+    "timestamp": "2021-06-29T00:56:18+00:00",
+    "lat": null,
+    "lon": null,
+    "location": "",
+    "description": "",
+    "is_video": true
+  },
+  {
+    "filename": "IMG_0706.JPG",
+    "timestamp": "2021-06-29T13:44:39-04:00",
+    "lat": 36.726789,
+    "lon": -81.909981,
+    "location": "",
+    "description": "",
+    "is_video": false
+  },
+  {
+    "filename": "IMG_0705.MOV",
+    "timestamp": "2021-06-29T17:27:10+00:00",
+    "lat": null,
+    "lon": null,
+    "location": "",
+    "description": "",
+    "is_video": true
+  },
+  {
+    "filename": "IMG_0707.PNG",
+    "timestamp": "2021-06-29T18:49:10",
+    "lat": null,
+    "lon": null,
+    "location": "",
+    "description": "",
+    "is_video": false
+  },
+  {
+    "filename": "64671803644__FAEBF1D4-99B1-4C6F-8B22-201C83020719.JPG",
+    "timestamp": "2021-06-29T23:53:56-04:00",
+    "lat": null,
+    "lon": null,
+    "location": "",
+    "description": "",
+    "is_video": false
+  },
+  {
+    "filename": "3A6CFD80-D0CA-4682-A5BB-8F3B76940E00.mov",
+    "timestamp": "",
+    "lat": null,
+    "lon": null,
+    "location": "",
+    "description": "",
+    "is_video": true
+  },
+  {
+    "filename": "IMG_0678.JPG",
+    "timestamp": "",
+    "lat": null,
+    "lon": null,
+    "location": "",
+    "description": "",
+    "is_video": false
+  },
+  {
+    "filename": "IMG_0683.JPG",
+    "timestamp": "",
+    "lat": null,
+    "lon": null,
+    "location": "",
+    "description": "",
+    "is_video": false
+  },
+  {
+    "filename": "IMG_0708.JPG",
+    "timestamp": "",
+    "lat": null,
+    "lon": null,
+    "location": "",
+    "description": "",
+    "is_video": false
+  }
+]

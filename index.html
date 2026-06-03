@@ -1,0 +1,1031 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>2021 Road Trip</title>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+  <style>
+    :root {
+      --bg:    #18100a;
+      --panel: #241508;
+      --strip: #0e0905;
+      --gold:  #c8893a;
+      --cream: #f0dfc0;
+      --dim:   #856848;
+      --polar: #fffef8;
+      --dot:   #ff7040;
+      --star:  #ffe066;
+      --info:  #c09a6a;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    html, body {
+      height: 100%;
+      background: var(--bg);
+      color: var(--cream);
+      font-family: Georgia, "Times New Roman", serif;
+      overflow: hidden;
+    }
+
+    #app {
+      display: flex;
+      flex-direction: column;
+      height: 100vh;
+    }
+
+    /* ── Top bar ─────────────────────────────────────────────── */
+    #top-bar {
+      height: 50px;
+      flex-shrink: 0;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0 24px;
+      border-bottom: 1px solid #2a1a08;
+    }
+
+    #title {
+      font-size: 20px;
+      letter-spacing: 7px;
+      color: var(--gold);
+      font-weight: normal;
+    }
+
+    #counter {
+      font-size: 13px;
+      color: var(--dim);
+      letter-spacing: 1px;
+    }
+
+    /* ── Main area ───────────────────────────────────────────── */
+    #main {
+      flex: 1;
+      display: flex;
+      min-height: 0;
+    }
+
+    /* ── Photo area ──────────────────────────────────────────── */
+    #photo-area {
+      flex: 1;
+      min-width: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    #photo-area::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background-image:
+        linear-gradient(#1c1810 1px, transparent 1px),
+        linear-gradient(90deg, #1c1810 1px, transparent 1px);
+      background-size: 48px 48px;
+      pointer-events: none;
+    }
+
+    #polaroid {
+      position: relative;
+      background: var(--polar);
+      padding: 13px 13px 54px 13px;
+      box-shadow: 8px 10px 28px rgba(0,0,0,0.9), 0 2px 8px rgba(0,0,0,0.5);
+      z-index: 1;
+      max-width: calc(100% - 40px);
+    }
+
+    #media-container {
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: #000;
+    }
+
+    #photo-img {
+      display: block;
+      max-width: min(740px, 100%);
+      max-height: min(470px, calc(100vh - 280px));
+      width: auto;
+      height: auto;
+      object-fit: contain;
+      transition: opacity 0.2s;
+    }
+
+    #photo-video {
+      display: none;
+      max-width: min(740px, 100%);
+      max-height: min(470px, calc(100vh - 280px));
+      width: auto;
+      height: auto;
+      background: #000;
+    }
+
+    #loading-spinner {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      color: rgba(240,223,192,0.3);
+      font-size: 14px;
+      letter-spacing: 2px;
+      pointer-events: none;
+      display: none;
+    }
+
+    #star-badge {
+      position: absolute;
+      top: -10px;
+      right: 4px;
+      color: var(--star);
+      font-size: 22px;
+      line-height: 1;
+      text-shadow: 0 0 8px rgba(255,224,102,0.6);
+      display: none;
+    }
+
+    #photo-caption {
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      height: 54px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 2px;
+    }
+
+    #caption-loc {
+      font-size: 11px;
+      font-style: italic;
+      color: #55442a;
+      max-width: 95%;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+    }
+
+    #caption-date {
+      font-size: 10px;
+      font-style: italic;
+      color: #887050;
+    }
+
+    /* ── Side panel ──────────────────────────────────────────── */
+    #side-panel {
+      width: 420px;
+      flex-shrink: 0;
+      background: var(--panel);
+      display: flex;
+      flex-direction: column;
+      padding: 12px;
+      gap: 10px;
+      border-left: 1px solid #2a1a08;
+    }
+
+    #map-container {
+      width: 100%;
+      height: 210px;
+      flex-shrink: 0;
+      background: #0c0a07;
+      outline: 1px solid #2a1a08;
+    }
+
+    .leaflet-tile-pane {
+      filter: brightness(0.75) saturate(0.6);
+    }
+
+    .leaflet-control-attribution {
+      font-size: 9px !important;
+      background: rgba(10,6,3,0.7) !important;
+      color: #555 !important;
+    }
+
+    .leaflet-control-attribution a { color: #666 !important; }
+
+    #info-panel {
+      flex: 1;
+      min-height: 0;
+      overflow-y: auto;
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+      scrollbar-width: thin;
+      scrollbar-color: #2a1a08 transparent;
+    }
+
+    #day-badge {
+      font-size: 11px;
+      color: var(--gold);
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      border-bottom: 1px solid #2a1a08;
+      padding-bottom: 6px;
+    }
+
+    #location-text {
+      font-size: 15px;
+      color: var(--cream);
+      line-height: 1.3;
+    }
+
+    #date-text {
+      font-size: 12px;
+      font-style: italic;
+      color: var(--dim);
+    }
+
+    #media-type-badge {
+      font-size: 10px;
+      letter-spacing: 1px;
+      color: var(--dim);
+      display: none;
+    }
+
+    #description-text {
+      font-size: 13px;
+      color: var(--info);
+      line-height: 1.6;
+      margin-top: 2px;
+    }
+
+    #nav-buttons {
+      flex-shrink: 0;
+      display: flex;
+      justify-content: center;
+      gap: 14px;
+      padding-top: 4px;
+    }
+
+    .nav-btn {
+      background: var(--bg);
+      color: var(--gold);
+      border: 1px solid #3a2008;
+      font-size: 18px;
+      padding: 8px 28px;
+      cursor: pointer;
+      font-family: Georgia, serif;
+      letter-spacing: 2px;
+      transition: background 0.15s, color 0.15s;
+      outline: none;
+    }
+
+    .nav-btn:hover { background: #2a1508; }
+    .nav-btn:active { background: var(--gold); color: var(--bg); }
+
+    /* ── Film strip ──────────────────────────────────────────── */
+    #film-strip {
+      height: 110px;
+      flex-shrink: 0;
+      background: var(--strip);
+      display: flex;
+      flex-direction: column;
+      border-top: 1px solid #1a1008;
+    }
+
+    .sprocket-row {
+      height: 13px;
+      flex-shrink: 0;
+      background-image: radial-gradient(ellipse 7px 6px at center, #000 55%, transparent 56%);
+      background-size: 22px 13px;
+      background-repeat: repeat-x;
+      background-position: 11px 0;
+    }
+
+    #thumb-row {
+      flex: 1;
+      display: flex;
+      align-items: center;
+      overflow-x: auto;
+      overflow-y: hidden;
+      gap: 3px;
+      padding: 0 10px;
+      scrollbar-width: thin;
+      scrollbar-color: #1a1008 var(--strip);
+    }
+
+    #thumb-row::-webkit-scrollbar { height: 4px; }
+    #thumb-row::-webkit-scrollbar-track { background: var(--strip); }
+    #thumb-row::-webkit-scrollbar-thumb { background: #2a1808; }
+
+    .thumb-item {
+      flex-shrink: 0;
+      width: 90px;
+      height: 68px;
+      cursor: pointer;
+      border: 2px solid #1a1208;
+      position: relative;
+      overflow: hidden;
+      background: #1a1208;
+      transition: border-color 0.15s;
+    }
+
+    .thumb-item:hover  { border-color: var(--dim); }
+    .thumb-item.active { border-color: var(--gold); }
+
+    .thumb-img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .thumb-video {
+      width: 100%;
+      height: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #4a3020;
+      font-size: 22px;
+      background: #1a1208;
+    }
+
+    .thumb-star {
+      position: absolute;
+      top: 1px;
+      right: 2px;
+      color: var(--star);
+      font-size: 12px;
+      line-height: 1;
+      text-shadow: 0 0 4px rgba(0,0,0,0.8);
+    }
+
+    /* ── Notes overlay ──────────────────────────────────────── */
+    #notes-overlay {
+      position: absolute;
+      inset: 0;
+      background: var(--panel);
+      display: flex;
+      flex-direction: column;
+      padding: 14px;
+      gap: 10px;
+      z-index: 9999;
+      border-left: 1px solid #2a1a08;
+    }
+
+    #notes-header {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      border-bottom: 1px solid #2a1a08;
+      padding-bottom: 8px;
+      flex-shrink: 0;
+    }
+
+    #notes-label {
+      font-size: 11px;
+      letter-spacing: 2px;
+      color: var(--gold);
+      text-transform: uppercase;
+    }
+
+    #notes-hint {
+      font-size: 10px;
+      color: var(--dim);
+      font-style: italic;
+    }
+
+    #notes-item-name {
+      font-size: 12px;
+      color: var(--dim);
+      font-style: italic;
+      flex-shrink: 0;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    #notes-textarea {
+      flex: 1;
+      background: #0e0905;
+      border: 1px solid #2a1a08;
+      color: var(--cream);
+      font-family: Georgia, serif;
+      font-size: 13px;
+      line-height: 1.65;
+      padding: 10px 12px;
+      resize: none;
+      outline: none;
+      scrollbar-width: thin;
+      scrollbar-color: #2a1a08 transparent;
+    }
+
+    #notes-textarea:focus { border-color: #4a2808; }
+
+    #notes-textarea::placeholder { color: #3a2810; font-style: italic; }
+
+    #notes-saved {
+      font-size: 10px;
+      color: var(--dim);
+      text-align: right;
+      flex-shrink: 0;
+      height: 14px;
+      letter-spacing: 1px;
+      transition: opacity 0.4s;
+    }
+
+    .thumb-note {
+      position: absolute;
+      bottom: 2px;
+      right: 2px;
+      width: 6px;
+      height: 6px;
+      background: var(--gold);
+      border-radius: 50%;
+      box-shadow: 0 0 4px rgba(0,0,0,0.8);
+    }
+
+    #note-indicator {
+      font-size: 11px;
+      color: var(--gold);
+      display: none;
+      margin-left: 8px;
+      opacity: 0.7;
+    }
+
+    /* ── Export modal ────────────────────────────────────────── */
+    #export-overlay {
+      position: fixed;
+      inset: 0;
+      background: rgba(10,6,3,0.92);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      z-index: 100;
+    }
+
+    #export-panel {
+      background: var(--panel);
+      border: 1px solid #3a2008;
+      width: min(700px, 94vw);
+      height: min(540px, 88vh);
+      display: flex;
+      flex-direction: column;
+      padding: 18px;
+      gap: 12px;
+    }
+
+    #export-header {
+      font-size: 12px;
+      letter-spacing: 2px;
+      color: var(--gold);
+      text-transform: uppercase;
+      border-bottom: 1px solid #2a1a08;
+      padding-bottom: 10px;
+      flex-shrink: 0;
+    }
+
+    #export-subhead {
+      font-size: 11px;
+      color: var(--dim);
+      font-style: italic;
+      margin-top: -4px;
+      flex-shrink: 0;
+    }
+
+    #export-text {
+      flex: 1;
+      background: #0e0905;
+      border: 1px solid #2a1a08;
+      color: var(--info);
+      font-family: Georgia, serif;
+      font-size: 12px;
+      line-height: 1.7;
+      padding: 12px;
+      resize: none;
+      outline: none;
+      scrollbar-width: thin;
+      scrollbar-color: #2a1a08 transparent;
+    }
+
+    #export-buttons {
+      display: flex;
+      gap: 10px;
+      justify-content: flex-end;
+      flex-shrink: 0;
+    }
+
+    #export-buttons button {
+      background: var(--bg);
+      color: var(--gold);
+      border: 1px solid #3a2008;
+      font-family: Georgia, serif;
+      font-size: 12px;
+      letter-spacing: 1px;
+      padding: 7px 22px;
+      cursor: pointer;
+    }
+
+    #export-buttons button:hover { background: #2a1508; }
+    #export-copy-done { color: var(--dim); font-size: 11px; align-self: center; margin-right: auto; display: none; }
+
+    /* ── Mobile layout ───────────────────────────────────────── */
+    @media (max-width: 900px) {
+      #main { flex-direction: column; }
+
+      #side-panel {
+        width: 100%;
+        height: auto;
+        flex-shrink: 0;
+        border-left: none;
+        border-top: 1px solid #2a1a08;
+        flex-direction: row;
+        flex-wrap: wrap;
+        gap: 8px;
+        padding: 8px;
+      }
+
+      #map-container { width: 100%; height: 160px; }
+
+      #info-panel { width: 100%; max-height: 120px; }
+
+      #nav-buttons { width: 100%; }
+
+      #film-strip { height: 80px; }
+
+      .thumb-item { width: 70px; height: 52px; }
+
+      #photo-area { padding: 10px; }
+
+      #polaroid { padding: 8px 8px 40px 8px; }
+
+      #photo-img, #photo-video {
+        max-width: 100%;
+        max-height: min(300px, calc(100vw - 40px));
+      }
+
+      #photo-caption { height: 40px; }
+    }
+  </style>
+</head>
+<body>
+<div id="app">
+
+  <header id="top-bar">
+    <span id="title">2021 ROAD TRIP</span>
+    <span id="counter">— / —<span id="note-indicator">✎</span></span>
+  </header>
+
+  <div id="export-overlay" style="display:none">
+    <div id="export-panel">
+      <div id="export-header">Notes Export</div>
+      <div id="export-subhead">Paste this into Claude to update captions.</div>
+      <textarea id="export-text" readonly spellcheck="false"></textarea>
+      <div id="export-buttons">
+        <span id="export-copy-done">copied ✓</span>
+        <button id="export-copy-btn">Copy All</button>
+        <button id="export-close-btn">Close (Esc)</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="main">
+
+    <div id="photo-area">
+      <div id="polaroid">
+        <div id="media-container">
+          <img id="photo-img" alt="" />
+          <video id="photo-video" playsinline loop></video>
+          <div id="loading-spinner">loading…</div>
+        </div>
+        <div id="star-badge">★</div>
+        <div id="photo-caption">
+          <span id="caption-loc"></span>
+          <span id="caption-date"></span>
+        </div>
+      </div>
+    </div>
+
+    <aside id="side-panel" style="position:relative">
+      <div id="map-container"></div>
+      <div id="info-panel">
+        <div id="day-badge"></div>
+        <div id="location-text"></div>
+        <div id="date-text"></div>
+        <div id="media-type-badge">▶ VIDEO</div>
+        <div id="description-text"></div>
+      </div>
+      <div id="nav-buttons">
+        <button class="nav-btn" id="btn-prev" title="Previous (←)">◀</button>
+        <button class="nav-btn" id="btn-next" title="Next (→ or Space)">▶</button>
+      </div>
+
+      <div id="notes-overlay" style="display:none">
+        <div id="notes-header">
+          <span id="notes-label">✎ Notes</span>
+          <span id="notes-hint">N or Esc to close · E to export all</span>
+        </div>
+        <div id="notes-item-name"></div>
+        <textarea id="notes-textarea" placeholder="What do you remember about this one? Why did you stop the car?"></textarea>
+        <div id="notes-saved"></div>
+      </div>
+    </aside>
+
+  </div>
+
+  <div id="film-strip">
+    <div class="sprocket-row"></div>
+    <div id="thumb-row"></div>
+    <div class="sprocket-row"></div>
+  </div>
+
+</div>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script>
+'use strict';
+
+const MONTHS = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+
+let catalog  = [];
+let dayIndex = {};
+let highlights = new Set();
+let currentIndex = 0;
+let map = null, routePolyline = null, photoMarker = null;
+
+const NOTES_KEY = 'roadtrip2021_notes';
+let notes = {};
+try { notes = JSON.parse(localStorage.getItem(NOTES_KEY) || '{}'); } catch(e) {}
+let notesMode = false;
+let saveTimer = null;
+
+const $counter       = document.getElementById('counter');
+const $noteIndicator = document.getElementById('note-indicator');
+const $notesOverlay  = document.getElementById('notes-overlay');
+const $notesItemName = document.getElementById('notes-item-name');
+const $notesTextarea = document.getElementById('notes-textarea');
+const $notesSaved    = document.getElementById('notes-saved');
+const $exportOverlay = document.getElementById('export-overlay');
+const $exportText    = document.getElementById('export-text');
+const $exportCopyBtn = document.getElementById('export-copy-btn');
+const $exportCopyDone= document.getElementById('export-copy-done');
+const $exportCloseBtn= document.getElementById('export-close-btn');
+const $polaroid  = document.getElementById('polaroid');
+const $img       = document.getElementById('photo-img');
+const $video     = document.getElementById('photo-video');
+const $spinner   = document.getElementById('loading-spinner');
+const $star      = document.getElementById('star-badge');
+const $capLoc    = document.getElementById('caption-loc');
+const $capDate   = document.getElementById('caption-date');
+const $dayBadge  = document.getElementById('day-badge');
+const $locText   = document.getElementById('location-text');
+const $dateText  = document.getElementById('date-text');
+const $vidBadge  = document.getElementById('media-type-badge');
+const $desc      = document.getElementById('description-text');
+const $thumbRow  = document.getElementById('thumb-row');
+
+function fmtDate(ts) {
+  if (!ts) return '';
+  const m = ts.match(/(\d{4})-(\d{2})-(\d{2})T(\d{2}:\d{2})/);
+  if (!m) return '';
+  return `${MONTHS[parseInt(m[2])-1]} ${parseInt(m[3])}, ${m[1]}  ·  ${m[4]}`;
+}
+
+function parsePoint(s) {
+  const m = s.match(/([-\d.]+)°,\s*([-\d.]+)°/);
+  return m ? [parseFloat(m[1]), parseFloat(m[2])] : null;
+}
+
+async function init() {
+  const [cat, days, timeline] = await Promise.all([
+    fetch('web_catalog.json').then(r => r.json()),
+    fetch('day_by_day.json').then(r => r.json()),
+    fetch('timeline_trip.json').then(r => r.json()),
+  ]);
+
+  catalog = cat.sort((a, b) => Date.parse(a.timestamp) - Date.parse(b.timestamp));
+
+  for (const d of days) {
+    dayIndex[d.day] = d;
+    const raw = (d.highlight || '').split('—')[0].trim().split(' ')[0].trim();
+    if (raw) highlights.add(raw);
+  }
+
+  const routePts = extractRoute(timeline);
+  initMap(routePts);
+  buildFilmStrip();
+  navigate(0);
+}
+
+function extractRoute(data) {
+  const pts = [];
+  for (const seg of (data.semanticSegments || [])) {
+    if (!seg.startTime) continue;
+    const t = seg.startTime;
+    if (t < '2020-05-31' || t > '2020-06-06T23:59:59') continue;
+    for (const pt of (seg.timelinePath || [])) {
+      const ll = parsePoint(pt.point || '');
+      if (ll) pts.push(ll);
+    }
+  }
+  return pts;
+}
+
+function initMap(routePts) {
+  map = L.map('map-container', {
+    zoomControl: false,
+    attributionControl: true,
+    dragging: false,
+    scrollWheelZoom: false,
+    doubleClickZoom: false,
+    touchZoom: false,
+    keyboard: false,
+  });
+
+  L.tileLayer('https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png', {
+    attribution: '© <a href="https://carto.com">CARTO</a>',
+    subdomains: 'abcd',
+    maxZoom: 19,
+  }).addTo(map);
+
+  if (routePts.length > 1) {
+    routePolyline = L.polyline(routePts, {
+      color: '#c8893a',
+      weight: 2,
+      opacity: 0.75,
+    }).addTo(map);
+    map.fitBounds(routePolyline.getBounds().pad(0.12));
+  } else {
+    map.setView([38.0, -96.0], 3);
+  }
+
+  const dotHtml = '<div style="width:11px;height:11px;background:#ff7040;border-radius:50%;border:2px solid #fffef8;box-shadow:0 0 6px rgba(255,112,64,0.7);"></div>';
+  const dotIcon = L.divIcon({ className: '', html: dotHtml, iconSize: [11,11], iconAnchor: [5.5,5.5] });
+  photoMarker = L.marker([38.0, -96.0], { icon: dotIcon }).addTo(map);
+}
+
+function buildFilmStrip() {
+  $thumbRow.innerHTML = '';
+  catalog.forEach((entry, i) => {
+    const item = document.createElement('div');
+    item.className = 'thumb-item';
+    item.dataset.index = i;
+
+    const img = document.createElement('img');
+    img.className = 'thumb-img';
+    img.src = 'thumbs/' + entry.src.replace(/\.[^.]+$/, '.jpg');
+    img.alt = '';
+    img.loading = 'lazy';
+    img.decoding = 'async';
+    item.appendChild(img);
+
+    if (highlights.has(entry.filename)) {
+      const s = document.createElement('span');
+      s.className = 'thumb-star';
+      s.textContent = '★';
+      item.appendChild(s);
+    }
+
+    if (entry.is_video) {
+      const v = document.createElement('span');
+      v.className = 'thumb-star';
+      v.style.cssText = 'right:auto;left:2px;font-size:10px;color:rgba(255,255,255,0.7);';
+      v.textContent = '▶';
+      item.appendChild(v);
+    }
+
+    if (notes[entry.filename]) {
+      const dot = document.createElement('span');
+      dot.className = 'thumb-note';
+      item.appendChild(dot);
+    }
+
+    item.addEventListener('click', () => navigate(i));
+    $thumbRow.appendChild(item);
+  });
+}
+
+/* ── Notes ─────────────────────────────────────────────────── */
+
+function openNotes() {
+  notesMode = true;
+  const entry = catalog[currentIndex];
+  $notesItemName.textContent = entry ? (entry.location || entry.filename) : '';
+  $notesTextarea.value = entry ? (notes[entry.filename] || '') : '';
+  $notesSaved.textContent = '';
+  $notesOverlay.style.display = 'flex';
+  $notesTextarea.focus();
+}
+
+function closeNotes() {
+  notesMode = false;
+  $notesOverlay.style.display = 'none';
+}
+
+function toggleNotes() {
+  notesMode ? closeNotes() : openNotes();
+}
+
+function saveCurrentNote() {
+  const entry = catalog[currentIndex];
+  if (!entry) return;
+  const val = $notesTextarea.value.trim();
+  if (val) {
+    notes[entry.filename] = $notesTextarea.value;
+  } else {
+    delete notes[entry.filename];
+  }
+  try { localStorage.setItem(NOTES_KEY, JSON.stringify(notes)); } catch(e) {}
+  updateNoteIndicator();
+  updateThumbNoteIndicator(currentIndex);
+}
+
+function updateNoteIndicator() {
+  const entry = catalog[currentIndex];
+  const hasNote = entry && !!notes[entry.filename];
+  $noteIndicator.style.display = hasNote ? 'inline' : 'none';
+}
+
+function updateThumbNoteIndicator(i) {
+  const items = $thumbRow.querySelectorAll('.thumb-item');
+  const el = items[i];
+  if (!el) return;
+  const existing = el.querySelector('.thumb-note');
+  const entry = catalog[i];
+  const hasNote = entry && !!notes[entry.filename];
+  if (hasNote && !existing) {
+    const dot = document.createElement('span');
+    dot.className = 'thumb-note';
+    el.appendChild(dot);
+  } else if (!hasNote && existing) {
+    existing.remove();
+  }
+}
+
+function openExport() {
+  const items = Object.entries(notes).filter(([,v]) => v.trim());
+  if (!items.length) {
+    $exportText.value = '(no notes yet)';
+  } else {
+    const lines = ['NOTES EXPORT — 2021 Road Trip\n'];
+    for (const [filename, text] of items) {
+      const entry = catalog.find(e => e.filename === filename);
+      const loc = entry ? entry.location : '';
+      lines.push(`${filename}${loc ? '  |  ' + loc : ''}`);
+      lines.push(text.trim());
+      lines.push('---');
+    }
+    $exportText.value = lines.join('\n');
+  }
+  $exportCopyDone.style.display = 'none';
+  $exportOverlay.style.display = 'flex';
+  $exportText.select();
+}
+
+function closeExport() {
+  $exportOverlay.style.display = 'none';
+}
+
+$notesTextarea.addEventListener('input', () => {
+  $notesSaved.textContent = '';
+  clearTimeout(saveTimer);
+  saveTimer = setTimeout(() => {
+    saveCurrentNote();
+    $notesSaved.textContent = 'saved';
+    setTimeout(() => { $notesSaved.textContent = ''; }, 1500);
+  }, 600);
+});
+
+$exportCopyBtn.addEventListener('click', () => {
+  navigator.clipboard.writeText($exportText.value).then(() => {
+    $exportCopyDone.style.display = 'inline';
+    setTimeout(() => { $exportCopyDone.style.display = 'none'; }, 2000);
+  }).catch(() => {
+    $exportText.select();
+    document.execCommand('copy');
+  });
+});
+
+$exportCloseBtn.addEventListener('click', closeExport);
+
+/* ─────────────────────────────────────────────────────────── */
+
+function navigate(index) {
+  currentIndex = Math.max(0, Math.min(index, catalog.length - 1));
+  if (notesMode) {
+    const entry = catalog[currentIndex];
+    $notesItemName.textContent = entry ? (entry.location || entry.filename) : '';
+    $notesTextarea.value = entry ? (notes[entry.filename] || '') : '';
+    $notesSaved.textContent = '';
+    $notesTextarea.focus();
+  }
+  updateDisplay();
+}
+
+function updateDisplay() {
+  const entry = catalog[currentIndex];
+  if (!entry) return;
+
+  const isVid  = !!entry.is_video;
+  const isHigh = highlights.has(entry.filename);
+  const day    = dayIndex[entry.day];
+  const dt     = fmtDate(entry.timestamp);
+  const src    = entry.src || entry.filename;
+
+  $counter.textContent = `${currentIndex + 1} / ${catalog.length}`;
+
+  if (isVid) {
+    $img.style.display = 'none';
+    $video.style.display = 'block';
+    $video.src = src;
+    $video.play().catch(() => {});
+  } else {
+    $video.pause();
+    $video.removeAttribute('src');
+    $video.style.display = 'none';
+    $img.style.display = 'block';
+    $img.src = src;
+  }
+
+  $capLoc.textContent = (entry.location || '').replace(/ — (VIDEO|DASHCAM|GOPRO)$/, '');
+  $capDate.textContent = dt;
+
+  $star.style.display = isHigh ? 'block' : 'none';
+
+  $dayBadge.textContent = day ? day.label : '';
+  $locText.textContent  = (entry.location || '').replace(/ — (VIDEO|DASHCAM|GOPRO)$/, '');
+  $dateText.textContent = dt;
+  $vidBadge.style.display = isVid ? 'block' : 'none';
+  $desc.textContent = entry.description || '';
+
+  if (map && entry.lat && entry.lon) {
+    photoMarker.setLatLng([entry.lat, entry.lon]);
+  }
+
+  updateNoteIndicator();
+
+  [-2, -1, 1, 2, 3].forEach(offset => {
+    const e = catalog[currentIndex + offset];
+    if (e && !e.is_video) { new Image().src = e.src; }
+  });
+
+  const items = $thumbRow.querySelectorAll('.thumb-item');
+  items.forEach((el, i) => el.classList.toggle('active', i === currentIndex));
+  const active = items[currentIndex];
+  if (active) {
+    $thumbRow.scrollLeft = active.offsetLeft - ($thumbRow.clientWidth / 2) + (active.offsetWidth / 2);
+  }
+}
+
+document.addEventListener('keydown', e => {
+  // Export modal open — only Escape closes it
+  if ($exportOverlay.style.display !== 'none') {
+    if (e.key === 'Escape') closeExport();
+    return;
+  }
+
+  // Notes textarea active — allow all typing; only Escape closes
+  if (e.target === $notesTextarea) {
+    if (e.key === 'Escape') {
+      e.preventDefault();
+      closeNotes();
+    }
+    return;
+  }
+
+  if (e.target.tagName === 'INPUT' || e.target.tagName === 'TEXTAREA') return;
+
+  if (e.key === 'n' || e.key === 'N') {
+    e.preventDefault();
+    toggleNotes();
+  } else if (e.key === 'e' || e.key === 'E') {
+    e.preventDefault();
+    openExport();
+  } else if (e.key === 'Escape' && notesMode) {
+    closeNotes();
+  } else if (e.key === 'ArrowRight' || e.key === ' ') {
+    e.preventDefault();
+    navigate(currentIndex + 1);
+  } else if (e.key === 'ArrowLeft') {
+    e.preventDefault();
+    navigate(currentIndex - 1);
+  } else if (e.key === 'Home') {
+    e.preventDefault();
+    navigate(0);
+  } else if (e.key === 'End') {
+    e.preventDefault();
+    navigate(catalog.length - 1);
+  }
+});
+
+document.getElementById('btn-prev').addEventListener('click', () => navigate(currentIndex - 1));
+document.getElementById('btn-next').addEventListener('click', () => navigate(currentIndex + 1));
+
+init().catch(err => {
+  document.body.innerHTML = `<div style="color:#c8893a;padding:40px;font-family:Georgia;font-size:16px;">
+    Failed to load: ${err.message}<br><br>
+    Open this file through a local server, e.g.<br>
+    <code>python -m http.server 8080</code><br>
+    then visit <code>http://localhost:8080</code>
+  </div>`;
+});
+</script>
+</body>
+</html>
