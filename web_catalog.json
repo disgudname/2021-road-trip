@@ -4,35 +4,53 @@
     "timestamp": "2021-06-21T23:23:19-04:00",
     "lat": 38.022894,
     "lon": -78.463119,
-    "location": "",
-    "description": "",
+    "location": "Charlottesville, VA",
+    "description": "Car packed and ready to roll — blue sleeping pad, blanket, and gear loaded in the back of the Outback for the overnight departure.",
     "is_video": false
   },
   {
-    "filename": "IMG_0581.MOV",
-    "timestamp": "2021-06-22T03:51:55+00:00",
-    "lat": null,
-    "lon": null,
-    "location": "",
-    "description": "",
-    "is_video": true
-  },
-  {
     "filename": "IMG_0582.MOV",
-    "timestamp": "2021-06-22T06:14:24+00:00",
+    "timestamp": "2021-06-22T02:14:24-04:00",
     "lat": null,
     "lon": null,
-    "location": "",
-    "description": "",
+    "location": "Overnight highway, central US",
+    "description": "Deep overnight drive, the road empty and dark — 'Highway Hypnosis' by Billy Strings in the speakers as the miles accumulate west.",
     "is_video": true
   },
   {
     "filename": "IMG_0583.MOV",
-    "timestamp": "2021-06-22T19:57:20+00:00",
+    "timestamp": "2021-06-22T14:57:20-05:00",
     "lat": null,
     "lon": null,
-    "location": "",
-    "description": "",
+    "location": "Gas station stop, Oklahoma",
+    "description": "A bird perched on a gas pump at an Oklahoma truck stop, eyeing a pizza crust on the concrete below.",
+    "is_video": true
+  },
+  {
+    "filename": "IMG_0584.MOV",
+    "timestamp": "2021-06-22T19:51:22-05:00",
+    "lat": null,
+    "lon": null,
+    "location": "I-40, western Oklahoma",
+    "description": "Westbound on I-40 as the evening sun angles through the windshield, a bottle of window cleaner on the dash — 'Texas Bound and Flyin'' on the speakers.",
+    "is_video": true
+  },
+  {
+    "filename": "IMG_0585.MOV",
+    "timestamp": "2021-06-22T20:33:19-05:00",
+    "lat": null,
+    "lon": null,
+    "location": "I-40, western Oklahoma",
+    "description": "The sunset lingers on the western horizon as the drive continues toward the Texas Panhandle.",
+    "is_video": true
+  },
+  {
+    "filename": "IMG_0586.MOV",
+    "timestamp": "2021-06-22T20:33:52-05:00",
+    "lat": null,
+    "lon": null,
+    "location": "I-40, western Oklahoma",
+    "description": "Another minute of the same westbound sunset, the sky fading from blue to gold above the flat highway.",
     "is_video": true
   },
   {
@@ -40,8 +58,8 @@
     "timestamp": "2021-06-22T20:38:49-05:00",
     "lat": 35.380253,
     "lon": -97.062661,
-    "location": "",
-    "description": "",
+    "location": "Near Oklahoma City, OK",
+    "description": "Heading west on I-40 straight into a blazing orange sunset over the Oklahoma plain, speed limit 70.",
     "is_video": false
   },
   {
@@ -49,44 +67,17 @@
     "timestamp": "2021-06-22T20:38:53-05:00",
     "lat": 35.380931,
     "lon": -97.064317,
-    "location": "",
-    "description": "",
+    "location": "Near Oklahoma City, OK",
+    "description": "Another frame of the Oklahoma sunset, a blue highway sign for upcoming exits visible to the right.",
     "is_video": false
-  },
-  {
-    "filename": "IMG_0584.MOV",
-    "timestamp": "2021-06-23T00:51:22+00:00",
-    "lat": null,
-    "lon": null,
-    "location": "",
-    "description": "",
-    "is_video": true
-  },
-  {
-    "filename": "IMG_0585.MOV",
-    "timestamp": "2021-06-23T01:33:19+00:00",
-    "lat": null,
-    "lon": null,
-    "location": "",
-    "description": "",
-    "is_video": true
-  },
-  {
-    "filename": "IMG_0586.MOV",
-    "timestamp": "2021-06-23T01:33:52+00:00",
-    "lat": null,
-    "lon": null,
-    "location": "",
-    "description": "",
-    "is_video": true
   },
   {
     "filename": "IMG_0590.JPG",
     "timestamp": "2021-06-23T06:29:51-05:00",
     "lat": 35.196011,
     "lon": -100.803169,
-    "location": "",
-    "description": "",
+    "location": "Gray County Rest Area, TX",
+    "description": "Overcast morning at the Gray County Rest Area — the end of Day 1's 24-hour marathon drive, the Texas Panhandle hills broken by a lone wind turbine on the ridge.",
     "is_video": false
   },
   {
@@ -94,8 +85,8 @@
     "timestamp": "2021-06-23T06:44:15-05:00",
     "lat": 35.197169,
     "lon": -100.802597,
-    "location": "",
-    "description": "",
+    "location": "Gray County Rest Area, TX",
+    "description": "Hazy morning at the rest stop, a fence line crossing the low grass-covered hills under a thick gray sky.",
     "is_video": false
   },
   {
@@ -103,8 +94,8 @@
     "timestamp": "2021-06-23T06:44:17-05:00",
     "lat": 35.197164,
     "lon": -100.802581,
-    "location": "",
-    "description": "",
+    "location": "Gray County Rest Area, TX",
+    "description": "Rest stop bollard lights in the early morning haze, the Texas grasslands stretching out behind them.",
     "is_video": false
   },
   {
@@ -112,8 +103,8 @@
     "timestamp": "2021-06-23T08:58:43-05:00",
     "lat": 35.249772,
     "lon": -102.78765,
-    "location": "",
-    "description": "",
+    "location": "I-40, West Texas Panhandle",
+    "description": "Passing Exit 15 for Ivy Road on I-40 — a name that belongs to a street back home in Charlottesville too — dry tan bluffs rising above the highway shoulder.",
     "is_video": false
   },
   {
@@ -121,26 +112,8 @@
     "timestamp": "2021-06-23T11:21:31-06:00",
     "lat": 34.974594,
     "lon": -104.952919,
-    "location": "",
-    "description": "",
-    "is_video": false
-  },
-  {
-    "filename": "IMG_0596.JPG",
-    "timestamp": "2021-06-23T11:21:31-06:00",
-    "lat": 34.974594,
-    "lon": -104.952919,
-    "location": "",
-    "description": "",
-    "is_video": false
-  },
-  {
-    "filename": "IMG_2862.JPG",
-    "timestamp": "2021-06-23T11:21:31-06:00",
-    "lat": 34.974594,
-    "lon": -104.952919,
-    "location": "",
-    "description": "",
+    "location": "I-40, eastern New Mexico (near Santa Rosa)",
+    "description": "I-40 stretches arrow-straight across the eastern New Mexico desert, a single semi ahead in the midday haze.",
     "is_video": false
   },
   {
@@ -148,8 +121,8 @@
     "timestamp": "2021-06-23T12:12:50-06:00",
     "lat": null,
     "lon": null,
-    "location": "",
-    "description": "",
+    "location": "New Mexico (rest stop)",
+    "description": "A yellow warning sign on a rest stop fence reads 'Warning Beware Of Snakes' — noted.",
     "is_video": false
   },
   {
@@ -157,8 +130,8 @@
     "timestamp": "2021-06-23T13:08:27-06:00",
     "lat": 35.105992,
     "lon": -106.646111,
-    "location": "",
-    "description": "",
+    "location": "Albuquerque, NM",
+    "description": "Crawling through Albuquerque construction traffic on I-40, a personal injury lawyer billboard looming over the corridor.",
     "is_video": false
   },
   {
@@ -166,8 +139,8 @@
     "timestamp": "2021-06-23T15:07:55-07:00",
     "lat": 35.373867,
     "lon": -109.035072,
-    "location": "",
-    "description": "",
+    "location": "New Mexico/Arizona state line, I-40",
+    "description": "I-40 at the New Mexico/Arizona border, a massive red sandstone mesa rising directly ahead as the highway cuts through the canyon.",
     "is_video": false
   },
   {
@@ -175,8 +148,8 @@
     "timestamp": "2021-06-23T16:08:12-06:00",
     "lat": 35.3713,
     "lon": -109.040558,
-    "location": "",
-    "description": "",
+    "location": "AZ/NM border, I-40",
+    "description": "The mesa face up close now, layered red sandstone strata visible as I-40 sweeps around its base near the state line.",
     "is_video": false
   },
   {
@@ -184,8 +157,8 @@
     "timestamp": "2021-06-23T16:08:15-06:00",
     "lat": 35.370531,
     "lon": -109.041861,
-    "location": "",
-    "description": "",
+    "location": "AZ/NM border, I-40",
+    "description": "Another frame of the border mesa, the broad sandstone face filling the windshield in the afternoon light.",
     "is_video": false
   },
   {
@@ -193,8 +166,8 @@
     "timestamp": "2021-06-23T18:31:03-07:00",
     "lat": 35.247764,
     "lon": -111.848419,
-    "location": "",
-    "description": "",
+    "location": "Flagstaff, AZ",
+    "description": "Driving through the ponderosa pine forest near Flagstaff as dusk settles, smoky air giving the trees a blue-gray haze.",
     "is_video": false
   },
   {
@@ -202,8 +175,8 @@
     "timestamp": "2021-06-23T18:31:36-07:00",
     "lat": 35.249611,
     "lon": -111.861297,
-    "location": "",
-    "description": "",
+    "location": "Flagstaff, AZ",
+    "description": "Construction barricades line the roadside through the smoky Flagstaff ponderosa forest, an orange electronic sign glowing in the haze.",
     "is_video": false
   },
   {
@@ -211,8 +184,8 @@
     "timestamp": "2021-06-23T19:55:08-07:00",
     "lat": 35.190839,
     "lon": -113.328361,
-    "location": "",
-    "description": "",
+    "location": "Route 66, western Arizona (near Seligman)",
+    "description": "A monsoon sunset erupts over western Arizona's high desert — virga hangs from the purple clouds as the horizon burns orange.",
     "is_video": false
   },
   {
@@ -220,8 +193,8 @@
     "timestamp": "2021-06-23T19:55:20-07:00",
     "lat": 35.191239,
     "lon": -113.332847,
-    "location": "",
-    "description": "",
+    "location": "Route 66, western Arizona",
+    "description": "The Arizona sky explodes in pink and crimson above the desert mountains, rain streaking down from the clouds in the fading light.",
     "is_video": false
   },
   {
@@ -229,8 +202,8 @@
     "timestamp": "2021-06-23T19:55:21-07:00",
     "lat": 35.19125,
     "lon": -113.333222,
-    "location": "",
-    "description": "",
+    "location": "Route 66, western Arizona",
+    "description": "Streaks of virga hang beneath storm clouds painted red by the setting sun over the Hualapai plateau.",
     "is_video": false
   },
   {
@@ -238,8 +211,8 @@
     "timestamp": "2021-06-23T19:55:22-07:00",
     "lat": 35.191261,
     "lon": -113.333969,
-    "location": "",
-    "description": "",
+    "location": "Route 66, western Arizona",
+    "description": "The sky glows crimson and violet as another monsoon cell drifts past the highway to the south.",
     "is_video": false
   },
   {
@@ -247,8 +220,8 @@
     "timestamp": "2021-06-23T19:55:23-07:00",
     "lat": 35.191264,
     "lon": -113.334342,
-    "location": "",
-    "description": "",
+    "location": "Route 66, western Arizona",
+    "description": "Continuing west through the Arizona monsoon sunset, the desert floor and distant peaks held in silhouette against the burning sky.",
     "is_video": false
   },
   {
@@ -256,35 +229,17 @@
     "timestamp": "2021-06-23T19:55:51-07:00",
     "lat": 35.191189,
     "lon": -113.344703,
-    "location": "",
-    "description": "",
+    "location": "Route 66, western Arizona",
+    "description": "The last of the sunset colors linger at the Arizona horizon, clouds and mountains fading into the purple dusk.",
     "is_video": false
-  },
-  {
-    "filename": "IMG_0602(1).MOV",
-    "timestamp": "2021-06-23T23:54:29+00:00",
-    "lat": null,
-    "lon": null,
-    "location": "",
-    "description": "",
-    "is_video": true
-  },
-  {
-    "filename": "IMG_0602.mov",
-    "timestamp": "2021-06-23T23:56:02+00:00",
-    "lat": null,
-    "lon": null,
-    "location": "",
-    "description": "",
-    "is_video": true
   },
   {
     "filename": "IMG_0613.JPG",
     "timestamp": "2021-06-24T08:25:10-07:00",
     "lat": 35.841369,
     "lon": -114.571403,
-    "location": "",
-    "description": "",
+    "location": "US-93, Arizona/Nevada border",
+    "description": "A sheer volcanic rock face towers above the road approaching the Nevada border, the formation jagged against a clear morning sky.",
     "is_video": false
   },
   {
@@ -292,26 +247,8 @@
     "timestamp": "2021-06-24T08:26:17-07:00",
     "lat": 35.850964,
     "lon": -114.590806,
-    "location": "",
-    "description": "",
-    "is_video": false
-  },
-  {
-    "filename": "IMG_2863.JPG",
-    "timestamp": "2021-06-24T08:26:17-07:00",
-    "lat": 35.850964,
-    "lon": -114.590806,
-    "location": "",
-    "description": "",
-    "is_video": false
-  },
-  {
-    "filename": "IMG_0615.JPG",
-    "timestamp": "2021-06-24T08:30:41-07:00",
-    "lat": 35.882119,
-    "lon": -114.615356,
-    "location": "",
-    "description": "",
+    "location": "US-93, Arizona/Nevada border",
+    "description": "The highway curves through the Mojave borderlands, barren rock formations flanking the road toward Nevada.",
     "is_video": false
   },
   {
@@ -319,8 +256,8 @@
     "timestamp": "2021-06-24T08:32:33-07:00",
     "lat": 35.882119,
     "lon": -114.615325,
-    "location": "",
-    "description": "",
+    "location": "US-93, near Hoover Dam",
+    "description": "A metal post covered in stickers and handwritten names at the roadside pull-off, canyon walls visible beyond.",
     "is_video": false
   },
   {
@@ -328,8 +265,8 @@
     "timestamp": "2021-06-24T08:33:28-07:00",
     "lat": 35.882125,
     "lon": -114.615372,
-    "location": "",
-    "description": "",
+    "location": "US-93, near Hoover Dam",
+    "description": "Jagged volcanic cliff face at the Nevada border pull-off — and a lizard tucked into the dark basalt, easy to miss against the deep blue sky.",
     "is_video": false
   },
   {
@@ -337,8 +274,8 @@
     "timestamp": "2021-06-24T08:39:04-07:00",
     "lat": 35.881972,
     "lon": -114.615228,
-    "location": "",
-    "description": "",
+    "location": "Near Hoover Dam, AZ/NV",
+    "description": "A wide desert valley opens from the US-93 pull-out, a glint of blue water — likely Lake Mohave — visible in the haze.",
     "is_video": false
   },
   {
@@ -346,8 +283,8 @@
     "timestamp": "2021-06-24T08:39:07-07:00",
     "lat": 35.881969,
     "lon": -114.615228,
-    "location": "",
-    "description": "",
+    "location": "Near Hoover Dam, AZ/NV",
+    "description": "Bare desert ridgelines and a haze-softened mountain range spread across the valley from the US-93 pull-out.",
     "is_video": false
   },
   {
@@ -355,8 +292,8 @@
     "timestamp": "2021-06-24T09:43:47-07:00",
     "lat": 36.133158,
     "lon": -115.179992,
-    "location": "",
-    "description": "",
+    "location": "Las Vegas, NV",
+    "description": "Passing the Area 15 / Meow Wolf immersive art complex on the Las Vegas corridor, palm trees out front.",
     "is_video": false
   },
   {
@@ -364,8 +301,8 @@
     "timestamp": "2021-06-24T09:43:47-07:00",
     "lat": 36.132961,
     "lon": -115.180078,
-    "location": "",
-    "description": "",
+    "location": "Las Vegas, NV",
+    "description": "Area 15's Meow Wolf complex from the highway, a white Prius passing in the foreground.",
     "is_video": false
   },
   {
@@ -373,8 +310,8 @@
     "timestamp": "2021-06-24T12:15:05-07:00",
     "lat": 37.532364,
     "lon": -115.232156,
-    "location": "",
-    "description": "",
+    "location": "Extraterrestrial Highway (NV-375), Nevada",
+    "description": "A junction sign beneath a lone tree on the remote Extraterrestrial Highway — entering Rachel and Area 51 territory.",
     "is_video": false
   },
   {
@@ -382,8 +319,8 @@
     "timestamp": "2021-06-24T13:19:58-07:00",
     "lat": 38.097461,
     "lon": -116.078622,
-    "location": "",
-    "description": "",
+    "location": "Central Nevada desert (US-95)",
+    "description": "The white Outback parked roadside in the Nevada backcountry south of the Extraterrestrial Highway, clouds building above the distant ridgeline.",
     "is_video": false
   },
   {
@@ -391,8 +328,8 @@
     "timestamp": "2021-06-24T13:19:58-07:00",
     "lat": 38.097461,
     "lon": -116.078622,
-    "location": "",
-    "description": "",
+    "location": "Central Nevada desert (US-95)",
+    "description": "The Outback posed in the Nevada desert south of Area 51 — broad flat valley, Virginia plate 4J-1180, clouds building on the horizon.",
     "is_video": false
   },
   {
@@ -400,8 +337,8 @@
     "timestamp": "2021-06-24T13:20:18-07:00",
     "lat": 38.097378,
     "lon": -116.078667,
-    "location": "",
-    "description": "",
+    "location": "Central Nevada desert (US-95)",
+    "description": "The Nevada desert at its most elemental — flat gravel plain reaching to distant mesa ridges under an enormous sky.",
     "is_video": false
   },
   {
@@ -409,8 +346,8 @@
     "timestamp": "2021-06-24T13:20:35-07:00",
     "lat": 38.097364,
     "lon": -116.07875,
-    "location": "",
-    "description": "",
+    "location": "Central Nevada desert (US-95)",
+    "description": "The Nevada highway vanishes to a single point — two lanes, yellow dashes, and nothing but gravel shoulder in every direction.",
     "is_video": false
   },
   {
@@ -418,8 +355,8 @@
     "timestamp": "2021-06-24T13:20:40-07:00",
     "lat": 38.097367,
     "lon": -116.07875,
-    "location": "",
-    "description": "",
+    "location": "Central Nevada desert (US-95)",
+    "description": "Looking back down the empty Nevada two-lane from the roadside pull-out, distant mountains barely visible in the haze.",
     "is_video": false
   },
   {
@@ -427,17 +364,8 @@
     "timestamp": "2021-06-24T13:21:11-07:00",
     "lat": 38.097181,
     "lon": -116.078667,
-    "location": "",
-    "description": "",
-    "is_video": false
-  },
-  {
-    "filename": "IMG_2883.JPG",
-    "timestamp": "2021-06-24T13:21:11-07:00",
-    "lat": 38.097181,
-    "lon": -116.078667,
-    "location": "",
-    "description": "",
+    "location": "Central Nevada desert (US-95)",
+    "description": "The Outback parked on the highway shoulder, dramatic cumulus clouds rising above the distant mountain ridgeline.",
     "is_video": false
   },
   {
@@ -445,8 +373,8 @@
     "timestamp": "2021-06-24T13:21:13-07:00",
     "lat": 38.097181,
     "lon": -116.078667,
-    "location": "",
-    "description": "",
+    "location": "Central Nevada desert (US-95)",
+    "description": "The road stretches ahead past the parked Outback, the enormous Nevada sky dominating the frame.",
     "is_video": false
   },
   {
@@ -454,8 +382,8 @@
     "timestamp": "2021-06-24T14:40:11-07:00",
     "lat": 37.643531,
     "lon": -115.739303,
-    "location": "",
-    "description": "",
+    "location": "Rachel, NV (Extraterrestrial Highway)",
+    "description": "A lone communications tower stands in the desert near Rachel, NV — deep in alien country on the Extraterrestrial Highway.",
     "is_video": false
   },
   {
@@ -463,8 +391,8 @@
     "timestamp": "2021-06-24T15:13:32-07:00",
     "lat": 37.532283,
     "lon": -115.242967,
-    "location": "",
-    "description": "",
+    "location": "Extraterrestrial Highway, Nevada",
+    "description": "A life-size alien statue stands guard outside a corrugated metal building on the Extraterrestrial Highway — obligatory stop in ET country.",
     "is_video": false
   },
   {
@@ -472,8 +400,8 @@
     "timestamp": "2021-06-24T17:51:27-07:00",
     "lat": 35.946583,
     "lon": -115.183358,
-    "location": "",
-    "description": "",
+    "location": "Near Jean/Primm, NV (I-15)",
+    "description": "An Area 51 souvenir shot glass propped on the door panel — 'S-4 Warning Restricted Area' on the red band.",
     "is_video": false
   },
   {
@@ -481,8 +409,8 @@
     "timestamp": "2021-06-24T18:02:46-07:00",
     "lat": 35.780061,
     "lon": -115.328972,
-    "location": "",
-    "description": "",
+    "location": "Jean, NV (I-15)",
+    "description": "Passing Terrible's Hotel & Casino in Jean on I-15, its Victorian-themed facade sticking out of the southern Nevada desert.",
     "is_video": false
   },
   {
@@ -490,8 +418,8 @@
     "timestamp": "2021-06-24T18:02:47-07:00",
     "lat": 35.779542,
     "lon": -115.329353,
-    "location": "",
-    "description": "",
+    "location": "Jean, NV (I-15)",
+    "description": "Another frame of Terrible's Casino in Jean — the truck stop marquee lit below the hotel sign, rearview mirror catching the driver.",
     "is_video": false
   },
   {
@@ -499,26 +427,26 @@
     "timestamp": "2021-06-24T20:34:07-07:00",
     "lat": 35.008358,
     "lon": -117.719794,
-    "location": "",
-    "description": "",
+    "location": "Mojave Desert, CA",
+    "description": "Twilight descends over the Mojave Desert, the last orange light clinging to the mountain silhouettes under a clear California sky.",
     "is_video": false
+  },
+  {
+    "filename": "3A6CFD80-D0CA-4682-A5BB-8F3B76940E00.mov",
+    "timestamp": "2021-06-24T23:00:00-07:00",
+    "lat": null,
+    "lon": null,
+    "location": "Nevada desert (night)",
+    "description": "The tie-dye alien souvenir from the ET Highway — glowing red eyes and psychedelic color, posed against the Subaru in the Nevada dark.",
+    "is_video": true
   },
   {
     "filename": "IMG_0639.JPG",
     "timestamp": "2021-06-25T05:31:49-07:00",
     "lat": 35.008308,
     "lon": -117.71975,
-    "location": "",
-    "description": "",
-    "is_video": false
-  },
-  {
-    "filename": "IMG_0640.JPG",
-    "timestamp": "2021-06-25T05:32:08-07:00",
-    "lat": 35.0083,
-    "lon": -117.71975,
-    "location": "",
-    "description": "",
+    "location": "Mojave, CA",
+    "description": "Waking up in the Mojave — a hazy orange sun rises between juniper trees at the overnight rest stop.",
     "is_video": false
   },
   {
@@ -526,26 +454,26 @@
     "timestamp": "2021-06-25T06:48:36-07:00",
     "lat": 35.606147,
     "lon": -117.668281,
-    "location": "",
-    "description": "",
+    "location": "Mojave, CA (Walmart)",
+    "description": "Morning supply run at the Mojave Walmart, the sun blazing over the store's roofline at 6:48 AM.",
     "is_video": false
   },
   {
-    "filename": "IMG_0642.JPG",
-    "timestamp": "2021-06-25T06:48:37-07:00",
-    "lat": 35.606147,
-    "lon": -117.668281,
-    "location": "",
-    "description": "",
-    "is_video": false
+    "filename": "IMG_0643.MOV",
+    "timestamp": "2021-06-25T10:41:42-07:00",
+    "lat": null,
+    "lon": null,
+    "location": "Owens Valley, CA (US-395)",
+    "description": "'International Feel' by Todd Rundgren plays as the camera pans from the Owens Valley road to an iPad showing Daft Punk's Electroma — a personal homage, the Sierra escarpment rising beyond.",
+    "is_video": true
   },
   {
     "filename": "IMG_0645.JPG",
     "timestamp": "2021-06-25T12:33:13-07:00",
     "lat": 37.730869,
     "lon": -118.969597,
-    "location": "",
-    "description": "",
+    "location": "Eastern Sierra (near Mammoth Lakes, CA)",
+    "description": "Tall ponderosa pines line a sandy clearing in the Eastern Sierra, their rust-red bark towering overhead — unlike anything back east.",
     "is_video": false
   },
   {
@@ -553,8 +481,8 @@
     "timestamp": "2021-06-25T15:26:33-07:00",
     "lat": 38.328117,
     "lon": -119.63395,
-    "location": "",
-    "description": "",
+    "location": "Sonora Pass, CA (CA-108)",
+    "description": "Ascending Sonora Pass on CA-108, snow patches clinging to the rocky peaks above the winding two-lane road.",
     "is_video": false
   },
   {
@@ -562,8 +490,8 @@
     "timestamp": "2021-06-25T15:32:15-07:00",
     "lat": 38.318036,
     "lon": -119.664925,
-    "location": "",
-    "description": "",
+    "location": "Sonora Pass, CA (CA-108)",
+    "description": "A sheer granite cliff towers over the road just below the Sonora Pass summit, snow still clinging to the shadowed crevices.",
     "is_video": false
   },
   {
@@ -571,8 +499,8 @@
     "timestamp": "2021-06-25T15:35:45-07:00",
     "lat": 38.323281,
     "lon": -119.679261,
-    "location": "",
-    "description": "",
+    "location": "Sonora Pass area, CA (CA-108)",
+    "description": "The road cuts through a narrow Sierra canyon below Sonora Pass, granite walls and conifers framing the valley ahead.",
     "is_video": false
   },
   {
@@ -580,8 +508,8 @@
     "timestamp": "2021-06-25T16:00:29-07:00",
     "lat": 38.340717,
     "lon": -119.825608,
-    "location": "",
-    "description": "",
+    "location": "Stanislaus National Forest (fire scar), CA",
+    "description": "A vast fire scar on the hillside below Sonora Pass — thousands of standing snags where the Sierra forest burned, green survivors along the creek.",
     "is_video": false
   },
   {
@@ -589,8 +517,8 @@
     "timestamp": "2021-06-25T16:00:37-07:00",
     "lat": 38.340717,
     "lon": -119.825608,
-    "location": "",
-    "description": "",
+    "location": "Stanislaus National Forest (fire scar), CA",
+    "description": "Another frame of the burn — blackened trunks filling the slope from boulder field to ridgeline under an overcast sky.",
     "is_video": false
   },
   {
@@ -598,8 +526,8 @@
     "timestamp": "2021-06-25T16:00:39-07:00",
     "lat": 38.340714,
     "lon": -119.825608,
-    "location": "",
-    "description": "",
+    "location": "Stanislaus National Forest (fire scar), CA",
+    "description": "The road winds past the fire zone, a National Forest sign visible at the lower right edge of the frame.",
     "is_video": false
   },
   {
@@ -607,8 +535,8 @@
     "timestamp": "2021-06-25T16:00:54-07:00",
     "lat": 38.340708,
     "lon": -119.825592,
-    "location": "",
-    "description": "",
+    "location": "Stanislaus National Forest (fire scar), CA",
+    "description": "The full extent of the burn zone from the highway — ridge to valley floor in charred snags, a fringe of green along the creek bottom.",
     "is_video": false
   },
   {
@@ -616,35 +544,17 @@
     "timestamp": "2021-06-25T16:04:10-07:00",
     "lat": 38.352425,
     "lon": -119.854339,
-    "location": "",
-    "description": "",
+    "location": "Stanislaus National Forest (fire scar), CA",
+    "description": "Ground-level in the fire scar — granite boulders and new grass sprouting among charred stumps and cut logs.",
     "is_video": false
-  },
-  {
-    "filename": "IMG_0643.MOV",
-    "timestamp": "2021-06-25T17:41:42+00:00",
-    "lat": null,
-    "lon": null,
-    "location": "",
-    "description": "",
-    "is_video": true
-  },
-  {
-    "filename": "IMG_0644.MOV",
-    "timestamp": "2021-06-25T17:42:00+00:00",
-    "lat": null,
-    "lon": null,
-    "location": "",
-    "description": "",
-    "is_video": true
   },
   {
     "filename": "IMG_0655.JPG",
     "timestamp": "2021-06-25T18:49:20-07:00",
     "lat": 37.689475,
     "lon": -121.812203,
-    "location": "",
-    "description": "",
+    "location": "Livermore, CA (GILLIG bus plant)",
+    "description": "Passing the GILLIG bus manufacturing plant in Livermore — a deliberate pilgrimage for a two-year transit driver who already knew he'd found his thing.",
     "is_video": false
   },
   {
@@ -652,8 +562,8 @@
     "timestamp": "2021-06-25T18:50:11-07:00",
     "lat": 37.687042,
     "lon": -121.812378,
-    "location": "",
-    "description": "",
+    "location": "Livermore, CA (GILLIG bus plant)",
+    "description": "The GILLIG visitor entrance sign on the fence — the company that builds transit buses for dozens of US cities.",
     "is_video": false
   },
   {
@@ -661,8 +571,8 @@
     "timestamp": "2021-06-25T18:50:23-07:00",
     "lat": 37.685928,
     "lon": -121.812386,
-    "location": "",
-    "description": "",
+    "location": "Livermore, CA (GILLIG bus plant)",
+    "description": "An entire fleet of finished GILLIG transit buses lines the delivery yard — fresh livery applied, rows of them ready to ship to cities across the country.",
     "is_video": false
   },
   {
@@ -670,8 +580,8 @@
     "timestamp": "2021-06-25T18:50:29-07:00",
     "lat": 37.685283,
     "lon": -121.812378,
-    "location": "",
-    "description": "",
+    "location": "Livermore, CA (GILLIG bus plant)",
+    "description": "More completed buses in the GILLIG yard — red and white vehicles lined up behind the landscaped perimeter fence.",
     "is_video": false
   },
   {
@@ -679,8 +589,8 @@
     "timestamp": "2021-06-25T18:50:39-07:00",
     "lat": 37.684319,
     "lon": -121.812386,
-    "location": "",
-    "description": "",
+    "location": "Livermore, CA (GILLIG bus plant)",
+    "description": "Italian cypresses line the GILLIG perimeter fence, completed transit buses visible in the production yard beyond.",
     "is_video": false
   },
   {
@@ -688,8 +598,8 @@
     "timestamp": "2021-06-25T18:51:15-07:00",
     "lat": 37.682808,
     "lon": -121.81105,
-    "location": "",
-    "description": "",
+    "location": "Livermore, CA (GILLIG bus plant)",
+    "description": "The shaded street alongside the GILLIG campus, another angle on the sprawling bus manufacturing facility.",
     "is_video": false
   },
   {
@@ -697,17 +607,8 @@
     "timestamp": "2021-06-25T19:20:19-07:00",
     "lat": 37.686717,
     "lon": -121.628625,
-    "location": "",
-    "description": "",
-    "is_video": false
-  },
-  {
-    "filename": "IMG_2908.JPG",
-    "timestamp": "2021-06-25T19:20:19-07:00",
-    "lat": 37.686717,
-    "lon": -121.628625,
-    "location": "",
-    "description": "",
+    "location": "Altamont Pass, CA (I-580)",
+    "description": "Descending Altamont Pass through the wind farm — one lane wide, two-way traffic, every commuter pushing hard, turbines spinning indifferently overhead.",
     "is_video": false
   },
   {
@@ -715,35 +616,44 @@
     "timestamp": "2021-06-25T19:20:21-07:00",
     "lat": 37.6867,
     "lon": -121.628303,
-    "location": "",
-    "description": "",
+    "location": "Altamont Pass, CA",
+    "description": "Winding further down Altamont Pass, a rock outcrop on the right and turbines on every hilltop to the west.",
     "is_video": false
   },
   {
-    "filename": "IMG_0665.JPG",
-    "timestamp": "2021-06-26T08:37:19-07:00",
-    "lat": 35.43195,
-    "lon": -120.887458,
-    "location": "",
-    "description": "",
-    "is_video": false
+    "filename": "IMG_0664.MOV",
+    "timestamp": "2021-06-26T07:02:41-07:00",
+    "lat": null,
+    "lon": null,
+    "location": "Desert highway, California",
+    "description": "Eddie Rabbitt's 'Drivin' My Life Away' on the speakers as the Outback heads west through flat desert plains, distant mountains on the horizon.",
+    "is_video": true
   },
   {
     "filename": "IMG_2909.JPG",
     "timestamp": "2021-06-26T08:37:19-07:00",
     "lat": 35.43195,
     "lon": -120.887458,
-    "location": "",
-    "description": "",
+    "location": "Morro Bay / Pismo Beach, CA",
+    "description": "Standing at the western terminus of the trip — the Pacific at Morro Bay, gentle surf rolling in, morning fog lifting off the water.",
     "is_video": false
+  },
+  {
+    "filename": "IMG_0666.MOV",
+    "timestamp": "2021-06-26T08:37:39-07:00",
+    "lat": null,
+    "lon": null,
+    "location": "Morro Bay / Pismo Beach, CA (Pacific Ocean)",
+    "description": "Feet in the surf at the western terminus — sandals in the Pacific at Morro Bay, the turnaround point of the whole journey.",
+    "is_video": true
   },
   {
     "filename": "IMG_0667.JPG",
     "timestamp": "2021-06-26T08:39:21-07:00",
     "lat": 35.431881,
     "lon": -120.887589,
-    "location": "",
-    "description": "",
+    "location": "Morro Bay / Pismo Beach, CA",
+    "description": "Waves rolling in along the Central Coast shore, the water a deep teal in the morning light.",
     "is_video": false
   },
   {
@@ -751,8 +661,8 @@
     "timestamp": "2021-06-26T09:56:45-07:00",
     "lat": 34.805436,
     "lon": -120.445306,
-    "location": "",
-    "description": "",
+    "location": "US-101, near Santa Maria, CA",
+    "description": "Highway sign for Route 1 South toward Lompoc and Vandenberg AFB — driving south along the California coast.",
     "is_video": false
   },
   {
@@ -760,8 +670,8 @@
     "timestamp": "2021-06-26T11:30:38-07:00",
     "lat": 34.296744,
     "lon": -119.341125,
-    "location": "",
-    "description": "",
+    "location": "Ventura County coast, CA",
+    "description": "Rolling south past a Ventura County beach, surfers in the water and RVs parked behind the dune grass.",
     "is_video": false
   },
   {
@@ -769,8 +679,8 @@
     "timestamp": "2021-06-26T11:30:40-07:00",
     "lat": 34.296497,
     "lon": -119.340936,
-    "location": "",
-    "description": "",
+    "location": "Ventura County coast, CA",
+    "description": "Another frame of the Ventura coast drive, beach grasses waving and surf breaking past the highway railing.",
     "is_video": false
   },
   {
@@ -778,26 +688,35 @@
     "timestamp": "2021-06-26T12:47:18-07:00",
     "lat": 34.039078,
     "lon": -118.551947,
-    "location": "",
-    "description": "",
+    "location": "Malibu, CA (Pacific Coast Highway)",
+    "description": "PCH traffic crawls through Malibu on a Saturday afternoon, cars queued between the hillside and the coast.",
     "is_video": false
   },
   {
-    "filename": "IMG_0664.MOV",
-    "timestamp": "2021-06-26T14:02:41+00:00",
+    "filename": "IMG_0672.MOV",
+    "timestamp": "2021-06-26T13:15:53-07:00",
     "lat": null,
     "lon": null,
-    "location": "",
-    "description": "",
+    "location": "Los Angeles area freeway",
+    "description": "Navigating the LA freeway system heading east, multi-lane traffic and trees in the midday heat.",
     "is_video": true
   },
   {
-    "filename": "IMG_0666.MOV",
-    "timestamp": "2021-06-26T15:37:39+00:00",
+    "filename": "IMG_0673.MOV",
+    "timestamp": "2021-06-26T16:49:54-07:00",
     "lat": null,
     "lon": null,
-    "location": "",
-    "description": "",
+    "location": "I-40 western terminus, Barstow, CA",
+    "description": "'East Bound and Down' by Jerry Reed plays as the camera slowly zooms in on a highway sign — the text resolves: Wilmington, NC, 2,554 miles. The beginning of the return at I-40's western end.",
+    "is_video": true
+  },
+  {
+    "filename": "IMG_0674.MOV",
+    "timestamp": "2021-06-26T18:14:00-07:00",
+    "lat": null,
+    "lon": null,
+    "location": "California/Nevada desert (I-15)",
+    "description": "A car hauler loaded with white Teslas rolls through the desert — fresh off the line from the Nevada Gigafactory.",
     "is_video": true
   },
   {
@@ -805,62 +724,44 @@
     "timestamp": "2021-06-26T18:45:31-07:00",
     "lat": 34.851047,
     "lon": -114.623986,
-    "location": "",
-    "description": "",
+    "location": "Parker, AZ area (Colorado River)",
+    "description": "The Subaru's climate display shows the outside temperature as the car crosses back into the Arizona desert heat on the return.",
     "is_video": false
   },
   {
-    "filename": "IMG_0672.MOV",
-    "timestamp": "2021-06-26T20:15:53+00:00",
-    "lat": null,
-    "lon": null,
-    "location": "",
-    "description": "",
-    "is_video": true
-  },
-  {
-    "filename": "IMG_0673.MOV",
-    "timestamp": "2021-06-26T23:49:54+00:00",
-    "lat": null,
-    "lon": null,
-    "location": "",
-    "description": "",
-    "is_video": true
-  },
-  {
-    "filename": "IMG_0674.MOV",
-    "timestamp": "2021-06-27T01:14:00+00:00",
-    "lat": null,
-    "lon": null,
-    "location": "",
-    "description": "",
-    "is_video": true
-  },
-  {
     "filename": "IMG_0676.MOV",
-    "timestamp": "2021-06-27T01:59:41+00:00",
+    "timestamp": "2021-06-26T18:59:41-07:00",
     "lat": null,
     "lon": null,
-    "location": "",
-    "description": "",
+    "location": "Arizona state line",
+    "description": "The Arizona state welcome sign comes into view as the Outback crosses back over the state line heading east.",
     "is_video": true
   },
   {
     "filename": "IMG_0677.MOV",
-    "timestamp": "2021-06-27T02:30:49+00:00",
+    "timestamp": "2021-06-26T19:30:49-07:00",
     "lat": null,
     "lon": null,
-    "location": "",
-    "description": "",
+    "location": "Arizona, evening stop",
+    "description": "An evening rest stop in Arizona — and there is a schoolie in the lot, a converted school bus living its best life among the semis in the fading light.",
     "is_video": true
   },
   {
-    "filename": "IMG_0679.MOV",
-    "timestamp": "2021-06-27T19:26:09+00:00",
+    "filename": "IMG_0678.JPG",
+    "timestamp": "2021-06-27T12:45:00-06:00",
     "lat": null,
     "lon": null,
-    "location": "",
-    "description": "",
+    "location": "Albuquerque, NM (AutoZone)",
+    "description": "The Subaru's original battery pulled from the engine bay in an Albuquerque AutoZone parking lot — acid-crusted after 153,000 miles, replaced on the return leg after the car barely started that morning.",
+    "is_video": false
+  },
+  {
+    "filename": "IMG_0679.MOV",
+    "timestamp": "2021-06-27T14:26:09-05:00",
+    "lat": null,
+    "lon": null,
+    "location": "I-40, Texas/Oklahoma",
+    "description": "One sedan towing another sedan down the interstate — an unusual road companion through the gray Texas sky on the return leg.",
     "is_video": true
   },
   {
@@ -868,8 +769,17 @@
     "timestamp": "2021-06-27T19:57:22-05:00",
     "lat": 35.196328,
     "lon": -100.803331,
-    "location": "",
-    "description": "",
+    "location": "Gray County Rest Area, TX",
+    "description": "Back at the Gray County Rest Area — the same stop where Day 1 ended, now bathed in golden return-leg light, the hills lush and green under a churning storm sky.",
+    "is_video": false
+  },
+  {
+    "filename": "IMG_0683.JPG",
+    "timestamp": "2021-06-27T21:10:00-05:00",
+    "lat": 35.196339,
+    "lon": -100.803314,
+    "location": "Gray County Rest Area, TX",
+    "description": "White Claw Hard Seltzer Natural Lime held up against the purple evening sky at the Texas rest stop.",
     "is_video": false
   },
   {
@@ -877,26 +787,8 @@
     "timestamp": "2021-06-27T21:26:58-05:00",
     "lat": 35.196331,
     "lon": -100.803314,
-    "location": "",
-    "description": "",
-    "is_video": false
-  },
-  {
-    "filename": "IMG_0685.JPG",
-    "timestamp": "2021-06-27T21:36:42-05:00",
-    "lat": 35.196342,
-    "lon": -100.803314,
-    "location": "",
-    "description": "",
-    "is_video": false
-  },
-  {
-    "filename": "IMG_0686.PNG",
-    "timestamp": "2021-06-27T21:38:02",
-    "lat": null,
-    "lon": null,
-    "location": "",
-    "description": "",
+    "location": "Gray County Rest Area, TX",
+    "description": "Settling in for the night at the Texas rest stop — nearly dark in the car as the clouds close in.",
     "is_video": false
   },
   {
@@ -904,8 +796,8 @@
     "timestamp": "2021-06-27T21:46:24-05:00",
     "lat": 35.196536,
     "lon": -100.803453,
-    "location": "",
-    "description": "",
+    "location": "Gray County Rest Area, TX",
+    "description": "A White Claw raised against a purple storm sky at the Texas Panhandle rest stop — night stop energy at its best.",
     "is_video": false
   },
   {
@@ -913,26 +805,8 @@
     "timestamp": "2021-06-27T21:46:33-05:00",
     "lat": 35.196533,
     "lon": -100.803453,
-    "location": "",
-    "description": "",
-    "is_video": false
-  },
-  {
-    "filename": "IMG_0689.JPG",
-    "timestamp": "2021-06-27T21:50:25-05:00",
-    "lat": 35.196525,
-    "lon": -100.803453,
-    "location": "",
-    "description": "",
-    "is_video": false
-  },
-  {
-    "filename": "IMG_0690.JPG",
-    "timestamp": "2021-06-27T21:50:43-05:00",
-    "lat": 35.196525,
-    "lon": -100.803453,
-    "location": "",
-    "description": "",
+    "location": "Gray County Rest Area, TX",
+    "description": "The storm clouds lit dramatically from below by rest stop lights, White Claw in hand and the Texas sky churning.",
     "is_video": false
   },
   {
@@ -940,8 +814,8 @@
     "timestamp": "2021-06-27T21:51:13-05:00",
     "lat": 35.196531,
     "lon": -100.803453,
-    "location": "",
-    "description": "",
+    "location": "Gray County Rest Area, TX",
+    "description": "The White Claw label more legible now — Hard Seltzer, the dramatic Texas sky still churning overhead.",
     "is_video": false
   },
   {
@@ -949,26 +823,8 @@
     "timestamp": "2021-06-27T22:08:54-05:00",
     "lat": 35.196342,
     "lon": -100.803314,
-    "location": "",
-    "description": "",
-    "is_video": false
-  },
-  {
-    "filename": "IMG_0693.JPG",
-    "timestamp": "2021-06-27T22:09:07-05:00",
-    "lat": 35.196339,
-    "lon": -100.803314,
-    "location": "",
-    "description": "",
-    "is_video": false
-  },
-  {
-    "filename": "IMG_0694.JPG",
-    "timestamp": "2021-06-27T22:09:19-05:00",
-    "lat": 35.196353,
-    "lon": -100.803314,
-    "location": "",
-    "description": "",
+    "location": "Gray County Rest Area, TX",
+    "description": "Rain begins at the rest stop — Arrowhead water bottle in the console, the Subaru radio glowing red as the storm rolls in.",
     "is_video": false
   },
   {
@@ -976,35 +832,62 @@
     "timestamp": "2021-06-27T22:09:32-05:00",
     "lat": 35.196358,
     "lon": -100.803314,
-    "location": "",
-    "description": "",
+    "location": "Gray County Rest Area, TX",
+    "description": "Riding out the rain in the Subaru — Spotify open with album art glowing, Arrowhead keeping the night going.",
     "is_video": false
   },
   {
-    "filename": "IMG_0696.JPG",
-    "timestamp": "2021-06-27T22:25:36-05:00",
-    "lat": 35.196456,
-    "lon": -100.803178,
-    "location": "",
-    "description": "",
-    "is_video": false
+    "filename": "IMG_0698.MOV",
+    "timestamp": "2021-06-28T17:55:32-05:00",
+    "lat": null,
+    "lon": null,
+    "location": "Rest stop, Tennessee (I-40)",
+    "description": "A fat squirrel lounges by an overflowing trash can at a lush Tennessee rest stop — afternoon break on the return leg.",
+    "is_video": true
   },
   {
-    "filename": "IMG_0697.JPG",
-    "timestamp": "2021-06-27T22:30:55-05:00",
-    "lat": 35.196367,
-    "lon": -100.803322,
-    "location": "",
-    "description": "",
-    "is_video": false
+    "filename": "IMG_0699.MOV",
+    "timestamp": "2021-06-28T18:53:16-05:00",
+    "lat": null,
+    "lon": null,
+    "location": "Bridge crossing, Tennessee",
+    "description": "Paul Simon's 'Graceland' plays as the Outback crosses a major Tennessee bridge — green bottomland through the window, Memphis close.",
+    "is_video": true
+  },
+  {
+    "filename": "IMG_0700.MOV",
+    "timestamp": "2021-06-28T18:54:29-05:00",
+    "lat": null,
+    "lon": null,
+    "location": "Memphis area, TN (I-40)",
+    "description": "Still going to Graceland — navigating the Memphis area interchange on I-40, a red pickup and construction yield sign ahead.",
+    "is_video": true
+  },
+  {
+    "filename": "IMG_0701.MOV",
+    "timestamp": "2021-06-28T19:55:43-05:00",
+    "lat": null,
+    "lon": null,
+    "location": "I-40, eastern Tennessee",
+    "description": "Rolling east through the Tennessee woodlands at dusk, the interstate clear except for a semi ahead.",
+    "is_video": true
+  },
+  {
+    "filename": "IMG_0702.MOV",
+    "timestamp": "2021-06-28T19:56:18-05:00",
+    "lat": null,
+    "lon": null,
+    "location": "I-40, eastern Tennessee",
+    "description": "'Runnin' on Empty' on the speakers as the Tennessee sky fades to pink — rolling east toward Virginia on the final push home.",
+    "is_video": true
   },
   {
     "filename": "IMG_0703.JPG",
     "timestamp": "2021-06-28T20:03:42-05:00",
     "lat": 35.596967,
     "lon": -89.054572,
-    "location": "",
-    "description": "",
+    "location": "I-40, West Memphis area",
+    "description": "An 'Adult Super Store' sign glows red on I-40 near Memphis — a classic piece of American highway roadside.",
     "is_video": false
   },
   {
@@ -1012,53 +895,17 @@
     "timestamp": "2021-06-28T20:12:27-05:00",
     "lat": 35.653611,
     "lon": -88.882539,
-    "location": "",
-    "description": "",
+    "location": "I-40, Jackson, TN",
+    "description": "Exit 80A for the Casey Jones Home and Railroad Museum in Jackson — a pink Tennessee sunset framing the signs.",
     "is_video": false
   },
   {
-    "filename": "IMG_0698.MOV",
-    "timestamp": "2021-06-28T22:55:32+00:00",
+    "filename": "IMG_0705.MOV",
+    "timestamp": "2021-06-29T13:27:10-04:00",
     "lat": null,
     "lon": null,
-    "location": "",
-    "description": "",
-    "is_video": true
-  },
-  {
-    "filename": "IMG_0699.MOV",
-    "timestamp": "2021-06-28T23:53:16+00:00",
-    "lat": null,
-    "lon": null,
-    "location": "",
-    "description": "",
-    "is_video": true
-  },
-  {
-    "filename": "IMG_0700.MOV",
-    "timestamp": "2021-06-28T23:54:29+00:00",
-    "lat": null,
-    "lon": null,
-    "location": "",
-    "description": "",
-    "is_video": true
-  },
-  {
-    "filename": "IMG_0701.MOV",
-    "timestamp": "2021-06-29T00:55:43+00:00",
-    "lat": null,
-    "lon": null,
-    "location": "",
-    "description": "",
-    "is_video": true
-  },
-  {
-    "filename": "IMG_0702.MOV",
-    "timestamp": "2021-06-29T00:56:18+00:00",
-    "lat": null,
-    "lon": null,
-    "location": "",
-    "description": "",
+    "location": "I-81, Southwest Virginia",
+    "description": "Approaching the Virginia Welcome Center on I-81 — green wooded hills and blue skies after nine days on the road.",
     "is_video": true
   },
   {
@@ -1066,71 +913,8 @@
     "timestamp": "2021-06-29T13:44:39-04:00",
     "lat": 36.726789,
     "lon": -81.909981,
-    "location": "",
-    "description": "",
-    "is_video": false
-  },
-  {
-    "filename": "IMG_0705.MOV",
-    "timestamp": "2021-06-29T17:27:10+00:00",
-    "lat": null,
-    "lon": null,
-    "location": "",
-    "description": "",
-    "is_video": true
-  },
-  {
-    "filename": "IMG_0707.PNG",
-    "timestamp": "2021-06-29T18:49:10",
-    "lat": null,
-    "lon": null,
-    "location": "",
-    "description": "",
-    "is_video": false
-  },
-  {
-    "filename": "64671803644__FAEBF1D4-99B1-4C6F-8B22-201C83020719.JPG",
-    "timestamp": "2021-06-29T23:53:56-04:00",
-    "lat": null,
-    "lon": null,
-    "location": "",
-    "description": "",
-    "is_video": false
-  },
-  {
-    "filename": "3A6CFD80-D0CA-4682-A5BB-8F3B76940E00.mov",
-    "timestamp": "",
-    "lat": null,
-    "lon": null,
-    "location": "",
-    "description": "",
-    "is_video": true
-  },
-  {
-    "filename": "IMG_0678.JPG",
-    "timestamp": "",
-    "lat": null,
-    "lon": null,
-    "location": "",
-    "description": "",
-    "is_video": false
-  },
-  {
-    "filename": "IMG_0683.JPG",
-    "timestamp": "",
-    "lat": null,
-    "lon": null,
-    "location": "",
-    "description": "",
-    "is_video": false
-  },
-  {
-    "filename": "IMG_0708.JPG",
-    "timestamp": "",
-    "lat": null,
-    "lon": null,
-    "location": "",
-    "description": "",
+    "location": "I-81, Southwest Virginia",
+    "description": "Google Maps announces 'Welcome to Virginia' on the iPad — almost home after 3,000 miles, the Blue Ridge ahead.",
     "is_video": false
   }
 ]

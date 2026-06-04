@@ -703,7 +703,7 @@ async function init() {
   catalog = cat.sort((a, b) => Date.parse(a.timestamp) - Date.parse(b.timestamp));
 
   for (const d of days) {
-    dayIndex[d.day] = d;
+    for (const dt of (d.dates || [d.date])) dayIndex[dt] = d;
     const raw = (d.highlight || '').split('—')[0].trim().split(' ')[0].trim();
     if (raw) highlights.add(raw);
   }
@@ -714,18 +714,36 @@ async function init() {
   navigate(0);
 }
 
+let routeTimedPts = [];
+
 function extractRoute(data) {
   const pts = [];
   for (const seg of (data.semanticSegments || [])) {
     if (!seg.startTime) continue;
     const t = seg.startTime;
-    if (t < '2020-05-31' || t > '2020-06-06T23:59:59') continue;
+    if (t < '2021-06-21' || t > '2021-06-29T23:59:59') continue;
     for (const pt of (seg.timelinePath || [])) {
       const ll = parsePoint(pt.point || '');
-      if (ll) pts.push(ll);
+      if (ll) {
+        pts.push(ll);
+        routeTimedPts.push({ t: Date.parse(pt.time), lat: ll[0], lon: ll[1] });
+      }
     }
   }
   return pts;
+}
+
+function interpolatePosition(isoTimestamp) {
+  if (!routeTimedPts.length) return null;
+  const t = Date.parse(isoTimestamp);
+  let lo = 0, hi = routeTimedPts.length - 1;
+  while (lo < hi) {
+    const mid = (lo + hi) >> 1;
+    if (routeTimedPts[mid].t < t) lo = mid + 1;
+    else hi = mid;
+  }
+  if (lo > 0 && Math.abs(routeTimedPts[lo - 1].t - t) < Math.abs(routeTimedPts[lo].t - t)) lo--;
+  return [routeTimedPts[lo].lat, routeTimedPts[lo].lon];
 }
 
 function initMap(routePts) {
@@ -770,7 +788,7 @@ function buildFilmStrip() {
 
     const img = document.createElement('img');
     img.className = 'thumb-img';
-    img.src = 'thumbs/' + entry.src.replace(/\.[^.]+$/, '.jpg');
+    img.src = 'thumbs/' + entry.filename.replace(/\.[^.]+$/, '.jpg');
     img.alt = '';
     img.loading = 'lazy';
     img.decoding = 'async';
@@ -925,7 +943,7 @@ function updateDisplay() {
 
   const isVid  = !!entry.is_video;
   const isHigh = highlights.has(entry.filename);
-  const day    = dayIndex[entry.day];
+  const day    = dayIndex[(entry.timestamp || '').substring(0, 10)];
   const dt     = fmtDate(entry.timestamp);
   const src    = entry.src || entry.filename;
 
@@ -955,8 +973,11 @@ function updateDisplay() {
   $vidBadge.style.display = isVid ? 'block' : 'none';
   $desc.textContent = entry.description || '';
 
-  if (map && entry.lat && entry.lon) {
-    photoMarker.setLatLng([entry.lat, entry.lon]);
+  if (map) {
+    const pos = (entry.lat && entry.lon)
+      ? [entry.lat, entry.lon]
+      : interpolatePosition(entry.timestamp);
+    if (pos) photoMarker.setLatLng(pos);
   }
 
   updateNoteIndicator();

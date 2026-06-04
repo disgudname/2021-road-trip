@@ -1,42 +1,32 @@
 [
   {
     "date": "2021-06-21",
-    "label": "Day 1 \u2014 Charlottesville to ???",
-    "summary": "",
-    "highlight": "IMG_0579.JPG",
+    "dates": ["2021-06-21", "2021-06-22"],
+    "label": "Day 1 — Charlottesville to Gray County",
+    "summary": "The trip almost didn't happen. Pat was days from losing his PTO when his boss caught him at work, heard there'd been no trip yet, and extended it on the spot. Days later, in a rabid fever, he threw gear in the Outback and left at 11 PM. He drove all night, through the following day — a bird eyeing a pizza crust at an Oklahoma gas pump, a blazing sunset straight down I-40, the darkness of the Texas Panhandle — 24 straight hours until the Outback finally rested at Gray County. Day one was insane.",
+    "highlight": "IMG_0587.JPG",
     "images": [
-      "IMG_0579.JPG"
-    ]
-  },
-  {
-    "date": "2021-06-22",
-    "label": "Day 2 \u2014 ??? to ???",
-    "summary": "",
-    "highlight": "IMG_0581.MOV",
-    "images": [
-      "IMG_0581.MOV",
+      "IMG_0579.JPG",
       "IMG_0582.MOV",
       "IMG_0583.MOV",
       "IMG_0587.JPG",
-      "IMG_0588.JPG"
-    ]
-  },
-  {
-    "date": "2021-06-23",
-    "label": "Day 3 \u2014 ??? to ???",
-    "summary": "",
-    "highlight": "IMG_0584.MOV",
-    "images": [
+      "IMG_0588.JPG",
       "IMG_0584.MOV",
       "IMG_0585.MOV",
       "IMG_0586.MOV",
       "IMG_0590.JPG",
       "IMG_0592.JPG",
-      "IMG_0593.JPG",
+      "IMG_0593.JPG"
+    ]
+  },
+  {
+    "date": "2021-06-23",
+    "label": "Day 2 — Texas Panhandle to western Arizona",
+    "summary": "Left Gray County behind and pushed west — through the Texas Panhandle, across New Mexico (beware of snakes, Albuquerque construction, the great red mesa at the AZ border), into smoky Flagstaff ponderosa forest by evening, and finishing with a monsoon sunset over western Arizona that stopped the camera every mile.",
+    "highlight": "IMG_0606.JPG",
+    "images": [
       "IMG_0594.JPG",
       "IMG_0595.JPG",
-      "IMG_0596.JPG",
-      "IMG_2862.JPG",
       "64616477078__CF85B1C3-6D62-4A81-971C-1EC45FBCFC5D.fullsizerender.JPG",
       "IMG_0598.JPG",
       "IMG_0599.JPG",
@@ -49,21 +39,17 @@
       "IMG_0608.JPG",
       "IMG_0609.JPG",
       "IMG_0610.JPG",
-      "IMG_0611.JPG",
-      "IMG_0602(1).MOV",
-      "IMG_0602.mov"
+      "IMG_0611.JPG"
     ]
   },
   {
     "date": "2021-06-24",
-    "label": "Day 4 \u2014 ??? to ???",
-    "summary": "",
-    "highlight": "IMG_0613.JPG",
+    "label": "Day 3 — Arizona to Nevada (Area 51 run)",
+    "summary": "Crossed the Colorado River at dawn, hit the graffiti rocks on US-93, passed through Las Vegas, and turned north onto the Extraterrestrial Highway. Alien statue in Rachel, shot glass purchased, 754 miles on the odometer at 110 mph top speed.",
+    "highlight": "IMG_0623.JPG",
     "images": [
       "IMG_0613.JPG",
       "IMG_0614.JPG",
-      "IMG_2863.JPG",
-      "IMG_0615.JPG",
       "IMG_0616.JPG",
       "IMG_0617.JPG",
       "IMG_0618.JPG",
@@ -77,10 +63,10 @@
       "IMG_0625.JPG",
       "IMG_0626.JPG",
       "IMG_0627.JPG",
-      "IMG_2883.JPG",
       "IMG_0628.JPG",
       "IMG_0629.JPG",
       "IMG_0630.JPG",
+      "3A6CFD80-D0CA-4682-A5BB-8F3B76940E00.mov",
       "IMG_0631.JPG",
       "IMG_0632.JPG",
       "IMG_0633.JPG",
@@ -89,14 +75,13 @@
   },
   {
     "date": "2021-06-25",
-    "label": "Day 5 \u2014 ??? to ???",
-    "summary": "",
-    "highlight": "IMG_0639.JPG",
+    "label": "Day 4 — Mojave to Bay Area (via Sonora Pass)",
+    "summary": "Woke at a Mojave rest stop to a smoky orange sunrise. Walmart run, then north on US-395 through the Owens Valley with the Sierra wall on the right. Over Sonora Pass through a fire scar, down into the Bay Area, and a deliberate loop past the GILLIG bus plant before cresting the Altamont wind farm at sunset.",
+    "highlight": "IMG_0661.JPG",
     "images": [
       "IMG_0639.JPG",
-      "IMG_0640.JPG",
       "IMG_0641.JPG",
-      "IMG_0642.JPG",
+      "IMG_0643.MOV",
       "IMG_0645.JPG",
       "IMG_0646.JPG",
       "IMG_0647.JPG",
@@ -106,8 +91,6 @@
       "IMG_0651.JPG",
       "IMG_0652.JPG",
       "IMG_0653.JPG",
-      "IMG_0643.MOV",
-      "IMG_0644.MOV",
       "IMG_0655.JPG",
       "IMG_0656.JPG",
       "IMG_0657.JPG",
@@ -115,82 +98,72 @@
       "IMG_0659.JPG",
       "IMG_0660.JPG",
       "IMG_0661.JPG",
-      "IMG_2908.JPG",
       "IMG_0662.JPG"
     ]
   },
   {
     "date": "2021-06-26",
-    "label": "Day 6 \u2014 ??? to ???",
-    "summary": "",
-    "highlight": "IMG_0665.JPG",
+    "label": "Day 5 — Central Coast CA to Arizona (turnaround)",
+    "summary": "Stood in the Pacific near Morro Bay at 8:37 AM — the westernmost point of the trip. Then south along PCH through Ventura and into Malibu, before turning the wheel east and driving hard all the way back to the Arizona/California border by nightfall.",
+    "highlight": "IMG_2909.JPG",
     "images": [
-      "IMG_0665.JPG",
+      "IMG_0664.MOV",
       "IMG_2909.JPG",
+      "IMG_0666.MOV",
       "IMG_0667.JPG",
       "IMG_0668.JPG",
       "IMG_0669.JPG",
       "IMG_0670.JPG",
       "IMG_0671.JPG",
-      "IMG_0664.MOV",
-      "IMG_0666.MOV",
-      "IMG_0675.JPG",
       "IMG_0672.MOV",
-      "IMG_0673.MOV"
+      "IMG_0673.MOV",
+      "IMG_0675.JPG"
     ]
   },
   {
     "date": "2021-06-27",
-    "label": "Day 7 \u2014 ??? to ???",
-    "summary": "",
-    "highlight": "IMG_0674.MOV",
+    "label": "Day 6 — Arizona to Gray County",
+    "summary": "Teslas on a hauler heading the same direction, the Arizona welcome sign in the rearview, then a noon pit stop at an Albuquerque AutoZone — car had barely started that morning, a new battery and some terminal grease from a helpful cashier saved the return leg. Then a long push east back to Gray County — the same stop where Day 1 finally came to rest — this time in lush green evening light under a churning storm sky, White Claws out, rain on the windshield, and nowhere to be.",
+    "highlight": "IMG_0687.JPG",
     "images": [
       "IMG_0674.MOV",
       "IMG_0676.MOV",
       "IMG_0677.MOV",
+      "IMG_0678.JPG",
       "IMG_0679.MOV",
       "IMG_0682.JPG",
+      "IMG_0683.JPG",
       "IMG_0684.JPG",
-      "IMG_0685.JPG",
-      "IMG_0686.PNG",
       "IMG_0687.JPG",
       "IMG_0688.JPG",
-      "IMG_0689.JPG",
-      "IMG_0690.JPG",
       "IMG_0691.JPG",
       "IMG_0692.JPG",
-      "IMG_0693.JPG",
-      "IMG_0694.JPG",
-      "IMG_0695.JPG",
-      "IMG_0696.JPG",
-      "IMG_0697.JPG"
+      "IMG_0695.JPG"
     ]
   },
   {
     "date": "2021-06-28",
-    "label": "Day 8 \u2014 ??? to ???",
-    "summary": "",
+    "label": "Day 7 — Texas to Tennessee",
+    "summary": "Through Memphis and into Tennessee — an Adult Superstore sign, the Casey Jones Railroad Museum exit, a fat squirrel at a rest stop, and a bridge crossing into the green wooded South. Driving into the night.",
     "highlight": "IMG_0703.JPG",
     "images": [
-      "IMG_0703.JPG",
-      "IMG_0704.JPG",
       "IMG_0698.MOV",
       "IMG_0699.MOV",
-      "IMG_0700.MOV"
+      "IMG_0700.MOV",
+      "IMG_0703.JPG",
+      "IMG_0704.JPG",
+      "IMG_0701.MOV",
+      "IMG_0702.MOV"
     ]
   },
   {
     "date": "2021-06-29",
-    "label": "Day 9 \u2014 ??? to Charlottesville",
-    "summary": "",
-    "highlight": "IMG_0701.MOV",
+    "label": "Day 8 — Tennessee to Charlottesville",
+    "summary": "The final push home. Google Maps announced 'Welcome to Virginia' near Wytheville. iPad charging on the desk in Charlottesville by 10:53 PM — UVA folder, 'The Color of Law,' and 3,000+ miles behind.",
+    "highlight": "IMG_0706.JPG",
     "images": [
-      "IMG_0701.MOV",
-      "IMG_0702.MOV",
-      "IMG_0706.JPG",
       "IMG_0705.MOV",
-      "IMG_0707.PNG",
-      "64671803644__FAEBF1D4-99B1-4C6F-8B22-201C83020719.JPG"
+      "IMG_0706.JPG"
     ]
   }
 ]
