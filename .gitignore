@@ -1,4 +1,7 @@
 extract_catalog.py
 .playwright-mcp/
-*.MOV
-*.mov
+# Cut from catalog or over GitHub's 100MB limit
+IMG_0581.MOV
+IMG_0602(1).MOV
+IMG_0602.mov
+IMG_0644.MOV
